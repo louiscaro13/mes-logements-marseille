@@ -1,5 +1,5 @@
 {
-"genere": "2026-11-28T19:59:41+00:00",
+"genere": "2026-11-29T20:28:58+00:00",
 "lues": {
 "bienici": 414,
 "figaro": 0
@@ -7,7 +7,7 @@
 "echecs": [
 "Le Figaro"
 ],
-"parfaits": 43,
+"parfaits": 44,
 "parfaits_pp": 4,
 "criteres": {
 "pieces": [
@@ -511,8 +511,35 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-11-28",
+"dispo": "2026-11-29",
 "dispo_source": "description",
+"parfait_pp": false
+},
+{
+"id": "bi:iad-france-2159637",
+"sources": [
+"bienici"
+],
+"loyer": 770.81,
+"pieces": 2,
+"surface": 40,
+"arr": 2,
+"quartier": "Euroméditerranée",
+"agence": "IAD France / Caroline Nalin",
+"url_agence": "https://bareme.iadfrance.fr/",
+"reference": "2159637",
+"url_bienici": "https://www.bienici.com/annonce/iad-france-2159637",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-11-18T18:55:48.268Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
 "parfait_pp": false
 },
 {
@@ -781,7 +808,7 @@
 "assouplissements": [],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-11-28",
+"dispo": "2026-11-29",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1273,7 +1300,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-11-28",
+"dispo": "2026-11-29",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1331,7 +1358,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-11-28",
+"dispo": "2026-11-29",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1389,7 +1416,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-11-28",
+"dispo": "2026-11-29",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1476,7 +1503,7 @@
 ],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-11-28",
+"dispo": "2026-11-29",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1650,37 +1677,8 @@
 ],
 "publie": "2026-11-27T15:51:35.556Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-11-28",
+"dispo": "2026-11-29",
 "dispo_source": "description",
-"parfait_pp": false
-},
-{
-"id": "bi:ag130161-562501910",
-"sources": [
-"bienici"
-],
-"loyer": 870,
-"pieces": 2,
-"surface": 43,
-"arr": 4,
-"quartier": "La Blancarde",
-"agence": "GIT'IMMO LOCATION",
-"url_agence": "https://www.citya.com/",
-"reference": "I63113",
-"url_bienici": "https://www.bienici.com/annonce/ag130161-562501910",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": false,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": null,
-"assouplissements": [
-"sans parking"
-],
-"publie": "2026-11-24T19:50:38.670Z",
-"deja_propose": null,
-"dispo": null,
-"dispo_source": null,
 "parfait_pp": false
 }
 ]
