@@ -1,13 +1,13 @@
 {
-"genere": "2026-11-29T20:28:58+00:00",
+"genere": "2026-11-30T22:01:54+00:00",
 "lues": {
-"bienici": 414,
+"bienici": 422,
 "figaro": 0
 },
 "echecs": [
 "Le Figaro"
 ],
-"parfaits": 44,
+"parfaits": 45,
 "parfaits_pp": 4,
 "criteres": {
 "pieces": [
@@ -455,7 +455,7 @@
 "ext_source": "annonce",
 "park_source": "annonce",
 "assouplissements": [],
-"publie": "2026-09-30T11:26:41.683Z",
+"publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
 "dispo": null,
 "dispo_source": null,
@@ -489,6 +489,33 @@
 "parfait_pp": false
 },
 {
+"id": "bi:guy-hoquet-18-GT1216-38",
+"sources": [
+"bienici"
+],
+"loyer": 890,
+"pieces": 2,
+"surface": 39,
+"arr": 9,
+"quartier": "La Panouse",
+"agence": "Guy Hoquet MARSEILLE 9",
+"url_agence": "https://www.google.com/search?q=Guy%20Hoquet%20MARSEILLE%209%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "38",
+"url_bienici": "https://www.bienici.com/annonce/guy-hoquet-18-GT1216-38",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
 "id": "bi:era-2-58747327",
 "sources": [
 "bienici"
@@ -511,62 +538,8 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-11-29",
+"dispo": "2026-11-30",
 "dispo_source": "description",
-"parfait_pp": false
-},
-{
-"id": "bi:iad-france-2159637",
-"sources": [
-"bienici"
-],
-"loyer": 770.81,
-"pieces": 2,
-"surface": 40,
-"arr": 2,
-"quartier": "Euroméditerranée",
-"agence": "IAD France / Caroline Nalin",
-"url_agence": "https://bareme.iadfrance.fr/",
-"reference": "2159637",
-"url_bienici": "https://www.bienici.com/annonce/iad-france-2159637",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "2026-11-18T18:55:48.268Z",
-"deja_propose": null,
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:hektor-comtesseciotat-55997",
-"sources": [
-"bienici"
-],
-"loyer": 790,
-"pieces": 2,
-"surface": 43,
-"arr": 2,
-"quartier": "Euroméditerranée",
-"agence": "LA COMTESSE IMMOBILIER ",
-"url_agence": "http://www.lacomtesse.fr/",
-"reference": "123456",
-"url_bienici": "https://www.bienici.com/annonce/hektor-comtesseciotat-55997",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "description",
-"assouplissements": [],
-"publie": "2026-11-24T09:27:24.520Z",
-"deja_propose": "2026-11-25",
-"dispo": null,
-"dispo_source": null,
 "parfait_pp": false
 },
 {
@@ -597,30 +570,30 @@
 "parfait_pp": false
 },
 {
-"id": "bi:hektor-berthoz-2061",
+"id": "bi:mgc-ancien-SNI_0000_263884",
 "sources": [
 "bienici"
 ],
-"loyer": 790,
+"loyer": 840.19,
 "pieces": 2,
-"surface": 37,
+"surface": 52,
 "arr": 8,
-"quartier": "Les Goudes",
-"agence": "STE IMMO BERTHOZ",
-"url_agence": "https://cabinet-berthoz.fr/",
-"reference": "GOUDES",
-"url_bienici": "https://www.bienici.com/annonce/hektor-berthoz-2061",
+"quartier": "Saint-Giniez",
+"agence": "CDC HABITAT",
+"url_agence": "https://www.google.com/search?q=CDC%20HABITAT%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "SNI_0000_263884",
+"url_bienici": "https://www.bienici.com/annonce/mgc-ancien-SNI_0000_263884",
 "url_figaro": null,
 "exterieur": "terrasse",
 "parking": true,
 "parking_option": false,
-"ext_source": "annonce",
+"ext_source": "description",
 "park_source": "annonce",
 "assouplissements": [],
-"publie": "2026-10-03T17:27:28.102Z",
-"deja_propose": "2026-11-25",
-"dispo": null,
-"dispo_source": null,
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": null,
+"dispo": "2026-11-30",
+"dispo_source": "annonce",
 "parfait_pp": false
 },
 {
@@ -700,6 +673,33 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:hektor-paul-stein-583",
+"sources": [
+"bienici"
+],
+"loyer": 655,
+"pieces": 2,
+"surface": 45,
+"arr": 11,
+"quartier": "La Pomme",
+"agence": "CABINET PAUL STEIN",
+"url_agence": "https://www.stein-immo.fr/",
+"reference": "M- 103",
+"url_bienici": "https://www.bienici.com/annonce/hektor-paul-stein-583",
+"url_figaro": null,
+"exterieur": "loggia",
+"parking": true,
+"parking_option": false,
+"ext_source": "description",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": null,
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -808,8 +808,35 @@
 "assouplissements": [],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-11-29",
+"dispo": "2026-11-30",
 "dispo_source": "description",
+"parfait_pp": false
+},
+{
+"id": "bi:hektor-projetimgest-2379",
+"sources": [
+"bienici"
+],
+"loyer": 800,
+"pieces": 2,
+"surface": 39.85,
+"arr": 12,
+"quartier": "Les Caillols",
+"agence": "PROJET IMMO GESTION ",
+"url_agence": "http://www.projetimmogestion.com/",
+"reference": "170",
+"url_bienici": "https://www.bienici.com/annonce/hektor-projetimgest-2379",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
 "parfait_pp": false
 },
 {
@@ -948,33 +975,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:ag694538-560439734",
-"sources": [
-"bienici"
-],
-"loyer": 845,
-"pieces": 3,
-"surface": 62,
-"arr": 15,
-"quartier": "La Cabucelle",
-"agence": "Valority Administration de Biens",
-"url_agence": "https://www.google.com/search?q=Valority%20Administration%20de%20Biens%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "VAL-22597",
-"url_bienici": "https://www.bienici.com/annonce/ag694538-560439734",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "description",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "2026-11-16T12:21:37.236Z",
-"deja_propose": "2026-11-25",
-"dispo": "2026-12-09",
-"dispo_source": "annonce",
-"parfait_pp": false
-},
-{
 "id": "bi:apimo-86743838",
 "sources": [
 "bienici"
@@ -1052,6 +1052,33 @@
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-26",
 "dispo": "2026-12-03",
+"dispo_source": "annonce",
+"parfait_pp": false
+},
+{
+"id": "bi:nockee-prop_ad_0345wHPuRAeAUfhUr2nwBB",
+"sources": [
+"bienici"
+],
+"loyer": 860,
+"pieces": 2,
+"surface": 44,
+"arr": 14,
+"quartier": "Saint-Barthélémy",
+"agence": "clickandrent",
+"url_agence": "https://www.google.com/search?q=clickandrent%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "A880",
+"url_bienici": "https://www.bienici.com/annonce/nockee-prop_ad_0345wHPuRAeAUfhUr2nwBB",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": "2026-11-25",
+"dispo": "2026-12-01",
 "dispo_source": "annonce",
 "parfait_pp": false
 },
@@ -1300,7 +1327,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-11-29",
+"dispo": "2026-11-30",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1358,37 +1385,8 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-11-29",
+"dispo": "2026-11-30",
 "dispo_source": "description",
-"parfait_pp": false
-},
-{
-"id": "bi:ag135527-560761100",
-"sources": [
-"bienici"
-],
-"loyer": 950,
-"pieces": 2,
-"surface": 47,
-"arr": 5,
-"quartier": "Saint-Pierre",
-"agence": "IMMO DE FRANCE PROVENCE",
-"url_agence": "https://www.google.com/search?q=IMMO%20DE%20FRANCE%20PROVENCE%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "297",
-"url_bienici": "https://www.bienici.com/annonce/ag135527-560761100",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "description",
-"assouplissements": [
-"budget 950 € (> 900 €)"
-],
-"publie": "2026-11-17T20:01:12.382Z",
-"deja_propose": "2026-11-25",
-"dispo": "2026-11-03",
-"dispo_source": "annonce",
 "parfait_pp": false
 },
 {
@@ -1416,7 +1414,36 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-11-29",
+"dispo": "2026-11-30",
+"dispo_source": "description",
+"parfait_pp": false
+},
+{
+"id": "bi:ag132582-563861870",
+"sources": [
+"bienici"
+],
+"loyer": 640,
+"pieces": 1,
+"surface": 25,
+"arr": 5,
+"quartier": "Saint-Pierre",
+"agence": "IMMOBILIERE PUJOL",
+"url_agence": "http://www.immobiliere-pujol.fr/",
+"reference": "1832neot",
+"url_bienici": "https://www.bienici.com/annonce/ag132582-563861870",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [
+"T1"
+],
+"publie": "2026-11-30T14:20:26.581Z",
+"deja_propose": null,
+"dispo": "2026-12-28",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1503,7 +1530,7 @@
 ],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-11-29",
+"dispo": "2026-11-30",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1649,35 +1676,6 @@
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
 "dispo": "2026-12-01",
-"dispo_source": "description",
-"parfait_pp": false
-},
-{
-"id": "bi:ladresse-1-adresse-14714622",
-"sources": [
-"bienici"
-],
-"loyer": 756,
-"pieces": 2,
-"surface": 28.05,
-"arr": 4,
-"quartier": "La Blancarde",
-"agence": "l'Adresse Marseille 8",
-"url_agence": "https://www.google.com/search?q=l%27Adresse%20Marseille%208%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "8354",
-"url_bienici": "https://www.bienici.com/annonce/ladresse-1-adresse-14714622",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": false,
-"parking_option": false,
-"ext_source": "description",
-"park_source": null,
-"assouplissements": [
-"sans parking"
-],
-"publie": "2026-11-27T15:51:35.556Z",
-"deja_propose": "2026-11-27",
-"dispo": "2026-11-29",
 "dispo_source": "description",
 "parfait_pp": false
 }
