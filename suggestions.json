@@ -1,13 +1,13 @@
 {
-"genere": "2026-11-30T22:23:53+00:00",
+"genere": "2026-12-01T14:35:35+00:00",
 "lues": {
-"bienici": 422,
+"bienici": 425,
 "figaro": 0
 },
 "echecs": [
 "Le Figaro"
 ],
-"parfaits": 45,
+"parfaits": 47,
 "parfaits_pp": 4,
 "criteres": {
 "pieces": [
@@ -354,6 +354,33 @@
 "parfait_pp": false
 },
 {
+"id": "bi:laforet-immo-facile-21270079",
+"sources": [
+"bienici"
+],
+"loyer": 846.2,
+"pieces": 3,
+"surface": 55.59,
+"arr": 4,
+"quartier": "Chutes Lavie",
+"agence": "Laforêt MARSEILLE 04",
+"url_agence": "https://www.google.com/search?q=Lafor%C3%AAt%20MARSEILLE%2004%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "3120",
+"url_bienici": "https://www.bienici.com/annonce/laforet-immo-facile-21270079",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
 "id": "bi:hektor-projetimgest-2740",
 "sources": [
 "bienici"
@@ -489,19 +516,19 @@
 "parfait_pp": false
 },
 {
-"id": "bi:guy-hoquet-18-GT1216-38",
+"id": "bi:century-21-202_3686_550",
 "sources": [
 "bienici"
 ],
 "loyer": 890,
 "pieces": 2,
-"surface": 39,
+"surface": 39.51,
 "arr": 9,
-"quartier": "La Panouse",
-"agence": "Guy Hoquet MARSEILLE 9",
-"url_agence": "https://www.google.com/search?q=Guy%20Hoquet%20MARSEILLE%209%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "38",
-"url_bienici": "https://www.bienici.com/annonce/guy-hoquet-18-GT1216-38",
+"quartier": "Le Cabot",
+"agence": "CENTURY 21 Coeur Neuf",
+"url_agence": "https://www.century21-coeur-neuf-marseille-9.com/",
+"reference": "550",
+"url_bienici": "https://www.bienici.com/annonce/century-21-202_3686_550",
 "url_figaro": null,
 "exterieur": "balcon",
 "parking": true,
@@ -509,8 +536,8 @@
 "ext_source": "annonce",
 "park_source": "annonce",
 "assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-30",
+"publie": "2026-10-02T00:16:28.252Z",
+"deja_propose": null,
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -538,7 +565,7 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-11-30",
+"dispo": "2026-12-01",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -592,7 +619,7 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-30",
-"dispo": "2026-11-30",
+"dispo": "2026-12-01",
 "dispo_source": "annonce",
 "parfait_pp": false
 },
@@ -651,6 +678,60 @@
 "parfait_pp": false
 },
 {
+"id": "bi:ag132582-553949261",
+"sources": [
+"bienici"
+],
+"loyer": 890,
+"pieces": 2,
+"surface": 43,
+"arr": 8,
+"quartier": "Vielle Chapelle",
+"agence": "IMMOBILIERE PUJOL",
+"url_agence": "http://www.immobiliere-pujol.fr/",
+"reference": "1447neot",
+"url_bienici": "https://www.bienici.com/annonce/ag132582-553949261",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-10-13T13:26:06.186Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:hektor-sogebrimo-7957",
+"sources": [
+"bienici"
+],
+"loyer": 895,
+"pieces": 3,
+"surface": 53,
+"arr": 1,
+"quartier": "Saint-Charles",
+"agence": "CABINET LAUGIER-FINE",
+"url_agence": "https://laugierfine.immo/",
+"reference": "T3 Camille Flammarion",
+"url_bienici": "https://www.bienici.com/annonce/hektor-sogebrimo-7957",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "description",
+"assouplissements": [],
+"publie": "2026-12-01T09:33:12.835Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
 "id": "bi:hektor-ibh-immo-2349",
 "sources": [
 "bienici"
@@ -705,6 +786,33 @@
 "parfait_pp": false
 },
 {
+"id": "bi:century-21-202_830_20021",
+"sources": [
+"bienici"
+],
+"loyer": 725,
+"pieces": 2,
+"surface": 35.39,
+"arr": 13,
+"quartier": "Saint-Jérome",
+"agence": "CENTURY 21 Immo-Conseil",
+"url_agence": "https://www.century21-ic-location-marseille.com/",
+"reference": "20021",
+"url_bienici": "https://www.bienici.com/annonce/century-21-202_830_20021",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-11-10T01:14:05.317Z",
+"deja_propose": null,
+"dispo": "2026-11-26",
+"dispo_source": "description",
+"parfait_pp": false
+},
+{
 "id": "bi:ag135282-561426911",
 "sources": [
 "bienici"
@@ -732,19 +840,19 @@
 "parfait_pp": false
 },
 {
-"id": "bi:century-21-202_279_68180",
+"id": "bi:century-21-202_830_20032",
 "sources": [
 "bienici"
 ],
-"loyer": 752,
+"loyer": 761,
 "pieces": 2,
-"surface": 44.53,
+"surface": 43.32,
 "arr": 13,
-"quartier": "Saint-Just",
-"agence": "CENTURY 21 Alphée Sga",
-"url_agence": "https://www.century21alphee.com/",
-"reference": "68180",
-"url_bienici": "https://www.bienici.com/annonce/century-21-202_279_68180",
+"quartier": "Château-Gombert",
+"agence": "CENTURY 21 Immo-Conseil",
+"url_agence": "https://www.century21-ic-location-marseille.com/",
+"reference": "20032",
+"url_bienici": "https://www.bienici.com/annonce/century-21-202_830_20032",
 "url_figaro": null,
 "exterieur": "terrasse",
 "parking": true,
@@ -752,10 +860,10 @@
 "ext_source": "annonce",
 "park_source": "annonce",
 "assouplissements": [],
-"publie": "2026-11-17T01:16:48.756Z",
-"deja_propose": "2026-11-25",
-"dispo": null,
-"dispo_source": null,
+"publie": "2026-12-01T01:10:21.987Z",
+"deja_propose": null,
+"dispo": "2026-05-01",
+"dispo_source": "description",
 "parfait_pp": false
 },
 {
@@ -808,35 +916,8 @@
 "assouplissements": [],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-11-30",
+"dispo": "2026-12-01",
 "dispo_source": "description",
-"parfait_pp": false
-},
-{
-"id": "bi:hektor-projetimgest-2379",
-"sources": [
-"bienici"
-],
-"loyer": 800,
-"pieces": 2,
-"surface": 39.85,
-"arr": 12,
-"quartier": "Les Caillols",
-"agence": "PROJET IMMO GESTION ",
-"url_agence": "http://www.projetimmogestion.com/",
-"reference": "170",
-"url_bienici": "https://www.bienici.com/annonce/hektor-projetimgest-2379",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-30",
-"dispo": null,
-"dispo_source": null,
 "parfait_pp": false
 },
 {
@@ -996,33 +1077,6 @@
 "park_source": "description",
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-25",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:ag135789-554110811",
-"sources": [
-"bienici"
-],
-"loyer": 854,
-"pieces": 3,
-"surface": 62,
-"arr": 13,
-"quartier": "Malpassé",
-"agence": "AGENCE DES TANNEURS",
-"url_agence": "https://www.google.com/search?q=AGENCE%20DES%20TANNEURS%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "L093114",
-"url_bienici": "https://www.bienici.com/annonce/ag135789-554110811",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "2026-10-14T12:35:57.328Z",
 "deja_propose": "2026-11-25",
 "dispo": null,
 "dispo_source": null,
@@ -1327,7 +1381,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-11-30",
+"dispo": "2026-12-01",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1385,7 +1439,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-11-30",
+"dispo": "2026-12-01",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1414,7 +1468,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-11-30",
+"dispo": "2026-12-01",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1530,8 +1584,37 @@
 ],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-11-30",
+"dispo": "2026-12-01",
 "dispo_source": "description",
+"parfait_pp": false
+},
+{
+"id": "bi:era-2-61782580",
+"sources": [
+"bienici"
+],
+"loyer": 830,
+"pieces": 3,
+"surface": 52,
+"arr": 10,
+"quartier": "La Capelette",
+"agence": "ERA ADEQUAT IMMOBILIER",
+"url_agence": "https://www.google.com/search?q=ERA%20ADEQUAT%20IMMOBILIER%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "3084",
+"url_bienici": "https://www.bienici.com/annonce/era-2-61782580",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": false,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-12-01T09:36:40.992Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
 "parfait_pp": false
 },
 {
@@ -1590,93 +1673,6 @@
 "deja_propose": "2026-11-25",
 "dispo": null,
 "dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:netty-company39599kba-appt-2045",
-"sources": [
-"bienici"
-],
-"loyer": 997,
-"pieces": 3,
-"surface": 64.5,
-"arr": 10,
-"quartier": "Marseille 10",
-"agence": "AU BUREAU DE L'IMMO",
-"url_agence": "https://www.google.com/search?q=AU%20BUREAU%20DE%20L%27IMMO%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "LA2045-ABDL",
-"url_bienici": "https://www.bienici.com/annonce/netty-company39599kba-appt-2045",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [
-"budget 997 € (> 900 €)"
-],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-25",
-"dispo": "2026-11-10",
-"dispo_source": "description",
-"parfait_pp": false
-},
-{
-"id": "bi:ag132582-555202649",
-"sources": [
-"bienici"
-],
-"loyer": 695,
-"pieces": 1,
-"surface": 19,
-"arr": 10,
-"quartier": "La Capelette",
-"agence": "IMMOBILIERE PUJOL",
-"url_agence": "http://www.immobiliere-pujol.fr/",
-"reference": "974neot",
-"url_bienici": "https://www.bienici.com/annonce/ag132582-555202649",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [
-"T1"
-],
-"publie": "2026-10-21T07:40:16.491Z",
-"deja_propose": "2026-11-25",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:netty-egagency-appt-2529",
-"sources": [
-"bienici"
-],
-"loyer": 700,
-"pieces": 1,
-"surface": 22,
-"arr": 10,
-"quartier": "La Capelette",
-"agence": "EG AGENCY",
-"url_agence": "https://egagency.fr/",
-"reference": "LA2529-EGAGENCY",
-"url_bienici": "https://www.bienici.com/annonce/netty-egagency-appt-2529",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": true,
-"ext_source": "annonce",
-"park_source": "description",
-"assouplissements": [
-"T1"
-],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-25",
-"dispo": "2026-12-01",
-"dispo_source": "description",
 "parfait_pp": false
 }
 ]
