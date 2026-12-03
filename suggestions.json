@@ -1,7 +1,7 @@
 {
-"genere": "2026-12-02T14:35:26+00:00",
+"genere": "2026-12-03T14:35:52+00:00",
 "lues": {
-"bienici": 438,
+"bienici": 431,
 "figaro": 0
 },
 "echecs": [
@@ -192,60 +192,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:seiitra-elyade_bi-22258",
-"sources": [
-"bienici"
-],
-"loyer": 712,
-"pieces": 2,
-"surface": 40.15,
-"arr": 10,
-"quartier": "Pont de Vivaux",
-"agence": "ELYADE SERVICES IMMOBILIERS",
-"url_agence": "https://www.elyade.com/",
-"reference": "22258",
-"url_bienici": "https://www.bienici.com/annonce/seiitra-elyade_bi-22258",
-"url_figaro": null,
-"exterieur": "loggia",
-"parking": true,
-"parking_option": false,
-"ext_source": "description",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-25",
-"dispo": "2026-12-17",
-"dispo_source": "annonce",
-"parfait_pp": false
-},
-{
-"id": "bi:citya-immobilier-1282-LAPP5116733",
-"sources": [
-"bienici"
-],
-"loyer": 781,
-"pieces": 2,
-"surface": 43.75,
-"arr": 10,
-"quartier": "Saint-Loup",
-"agence": "Citya Perier Immobilier",
-"url_agence": "https://www.citya.com/",
-"reference": "LAPP5116733",
-"url_bienici": "https://www.bienici.com/annonce/citya-immobilier-1282-LAPP5116733",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "2026-11-03T16:07:25.172Z",
-"deja_propose": "2026-11-27",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:citya-immobilier-1282-GES57230076-93",
 "sources": [
 "bienici"
@@ -294,7 +240,7 @@
 "park_source": "annonce",
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": null,
+"deja_propose": "2026-12-02",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -321,33 +267,6 @@
 "park_source": "description",
 "assouplissements": [],
 "publie": "2026-10-27T09:28:55.159Z",
-"deja_propose": "2026-11-25",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:citya-immobilier-16802-GES89210176-59",
-"sources": [
-"bienici"
-],
-"loyer": 696.89,
-"pieces": 2,
-"surface": 41.85,
-"arr": 4,
-"quartier": "La Blancarde",
-"agence": "Citya Paradis",
-"url_agence": "https://www.citya.com/",
-"reference": "GES89210176-59",
-"url_bienici": "https://www.bienici.com/annonce/citya-immobilier-16802-GES89210176-59",
-"url_figaro": null,
-"exterieur": "loggia",
-"parking": true,
-"parking_option": false,
-"ext_source": "description",
-"park_source": "description",
-"assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
 "dispo": null,
 "dispo_source": null,
@@ -408,33 +327,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:ag130161-562501910",
-"sources": [
-"bienici"
-],
-"loyer": 870,
-"pieces": 2,
-"surface": 43,
-"arr": 4,
-"quartier": "La Blancarde",
-"agence": "GIT'IMMO LOCATION",
-"url_agence": "https://www.google.com/search?q=GIT%27IMMO%20LOCATION%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "I63113",
-"url_bienici": "https://www.bienici.com/annonce/ag130161-562501910",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "description",
-"assouplissements": [],
-"publie": "2026-11-24T19:50:38.670Z",
-"deja_propose": "2026-11-28",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:hektor-sogebrimo-7957",
 "sources": [
 "bienici"
@@ -484,6 +376,33 @@
 "assouplissements": [],
 "publie": "2026-11-19T16:04:29.204Z",
 "deja_propose": "2026-11-25",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:laforet-immo-facile-19510092",
+"sources": [
+"bienici"
+],
+"loyer": 786,
+"pieces": 2,
+"surface": 41.38,
+"arr": 9,
+"quartier": "Le Cabot",
+"agence": "Laforêt MARSEILLE 08",
+"url_agence": "https://www.google.com/search?q=Lafor%C3%AAt%20MARSEILLE%2008%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "943",
+"url_bienici": "https://www.bienici.com/annonce/laforet-immo-facile-19510092",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-11-06T19:13:28.883Z",
+"deja_propose": null,
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -646,8 +565,35 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-12-02",
+"dispo": "2026-12-03",
 "dispo_source": "description",
+"parfait_pp": false
+},
+{
+"id": "bi:iad-france-2159637",
+"sources": [
+"bienici"
+],
+"loyer": 770.81,
+"pieces": 2,
+"surface": 40,
+"arr": 2,
+"quartier": "Euroméditerranée",
+"agence": "IAD France / Caroline Nalin",
+"url_agence": "https://bareme.iadfrance.fr/",
+"reference": "2159637",
+"url_bienici": "https://www.bienici.com/annonce/iad-france-2159637",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-11-18T18:55:48.268Z",
+"deja_propose": "2026-11-29",
+"dispo": null,
+"dispo_source": null,
 "parfait_pp": false
 },
 {
@@ -673,6 +619,33 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:ag132582-564455012",
+"sources": [
+"bienici"
+],
+"loyer": 825,
+"pieces": 2,
+"surface": 40,
+"arr": 8,
+"quartier": "Le Rouet",
+"agence": "IMMOBILIERE PUJOL",
+"url_agence": "http://www.immobiliere-pujol.fr/",
+"reference": "1488neot",
+"url_bienici": "https://www.bienici.com/annonce/ag132582-564455012",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-12-02T18:56:08.070Z",
+"deja_propose": null,
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -834,7 +807,7 @@
 "park_source": "annonce",
 "assouplissements": [],
 "publie": "2026-11-25T01:18:49.874Z",
-"deja_propose": null,
+"deja_propose": "2026-12-02",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -942,7 +915,7 @@
 "park_source": "description",
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": null,
+"deja_propose": "2026-12-02",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -970,7 +943,7 @@
 "assouplissements": [],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-02",
+"dispo": "2026-12-03",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -996,7 +969,7 @@
 "park_source": "description",
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": null,
+"deja_propose": "2026-12-02",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -1050,7 +1023,7 @@
 "park_source": "annonce",
 "assouplissements": [],
 "publie": "2026-12-01T15:59:01.173Z",
-"deja_propose": null,
+"deja_propose": "2026-12-02",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -1104,7 +1077,7 @@
 "park_source": "description",
 "assouplissements": [],
 "publie": "2026-12-02T10:16:49.770Z",
-"deja_propose": null,
+"deja_propose": "2026-12-02",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -1434,6 +1407,33 @@
 "parfait_pp": false
 },
 {
+"id": "bi:netty-theagency-appt-3541",
+"sources": [
+"bienici"
+],
+"loyer": 900,
+"pieces": 3,
+"surface": 53.17,
+"arr": 11,
+"quartier": "Marseille 11",
+"agence": "THE AGENCY",
+"url_agence": "https://www.google.com/search?q=THE%20AGENCY%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "LA3541-THEAGENCY",
+"url_bienici": "https://www.bienici.com/annonce/netty-theagency-appt-3541",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-12-02T17:07:28.724Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
 "id": "bi:era-2-59469122",
 "sources": [
 "bienici"
@@ -1458,6 +1458,35 @@
 "deja_propose": "2026-11-25",
 "dispo": null,
 "dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:ag132582-562933943",
+"sources": [
+"bienici"
+],
+"loyer": 850,
+"pieces": 2,
+"surface": 28,
+"arr": 6,
+"quartier": "Castellane",
+"agence": "IMMOBILIERE PUJOL",
+"url_agence": "http://www.immobiliere-pujol.fr/",
+"reference": "1770neot",
+"url_bienici": "https://www.bienici.com/annonce/ag132582-562933943",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": false,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-11-26T14:19:59.968Z",
+"deja_propose": null,
+"dispo": "2026-11-19",
+"dispo_source": "annonce",
 "parfait_pp": false
 },
 {
@@ -1514,7 +1543,7 @@
 ],
 "publie": "2026-11-10T19:04:13.612Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-03",
+"dispo": "2026-12-10",
 "dispo_source": "annonce",
 "parfait_pp": false
 },
@@ -1542,25 +1571,54 @@
 "T1"
 ],
 "publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": "2026-12-02",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:era-2-48153578",
+"sources": [
+"bienici"
+],
+"loyer": 620,
+"pieces": 2,
+"surface": 38.79,
+"arr": 5,
+"quartier": "La Conception",
+"agence": "ERA VL IMMOBILIER 13005",
+"url_agence": "https://www.google.com/search?q=ERA%20VL%20IMMOBILIER%2013005%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "VL30",
+"url_bienici": "https://www.bienici.com/annonce/era-2-48153578",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": false,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-12-02T18:14:51.181Z",
 "deja_propose": null,
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
 },
 {
-"id": "bi:ag132582-564136148",
+"id": "bi:netty-pellegrin-appt-1088",
 "sources": [
 "bienici"
 ],
-"loyer": 740,
+"loyer": 731,
 "pieces": 2,
-"surface": 40,
+"surface": 55,
 "arr": 5,
-"quartier": "Baille",
-"agence": "IMMOBILIERE PUJOL",
-"url_agence": "http://www.immobiliere-pujol.fr/",
-"reference": "1760neot",
-"url_bienici": "https://www.bienici.com/annonce/ag132582-564136148",
+"quartier": "La Conception",
+"agence": "CABINET PELLEGRIN",
+"url_agence": "https://www.google.com/search?q=CABINET%20PELLEGRIN%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "LA1088-PELLEGRIN",
+"url_bienici": "https://www.bienici.com/annonce/netty-pellegrin-appt-1088",
 "url_figaro": null,
 "exterieur": "balcon",
 "parking": false,
@@ -1570,26 +1628,26 @@
 "assouplissements": [
 "sans parking"
 ],
-"publie": "2026-12-01T14:30:24.243Z",
+"publie": "2026-12-03T13:00:34.700Z",
 "deja_propose": null,
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
 },
 {
-"id": "bi:hektor-DALLAporta-941",
+"id": "bi:hektor-DALLAporta-938",
 "sources": [
 "bienici"
 ],
-"loyer": 850,
+"loyer": 830,
 "pieces": 2,
 "surface": 30.01,
 "arr": 5,
 "quartier": "Baille",
 "agence": "Cabinet DALLAPORTA",
 "url_agence": "https://dallaportaimmobilier.la-boite-immo.com/",
-"reference": "174BAI2",
-"url_bienici": "https://www.bienici.com/annonce/hektor-DALLAporta-941",
+"reference": "174BAI1",
+"url_bienici": "https://www.bienici.com/annonce/hektor-DALLAporta-938",
 "url_figaro": null,
 "exterieur": "terrasse",
 "parking": false,
@@ -1600,66 +1658,8 @@
 "sans parking"
 ],
 "publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-27",
-"dispo": "2026-12-02",
-"dispo_source": "description",
-"parfait_pp": false
-},
-{
-"id": "bi:iad-france-2168153",
-"sources": [
-"bienici"
-],
-"loyer": 865,
-"pieces": 2,
-"surface": 59.27,
-"arr": 5,
-"quartier": "Le Camas",
-"agence": "IAD France / Romain Boussac",
-"url_agence": "https://bareme.iadfrance.fr/",
-"reference": "2168153",
-"url_bienici": "https://www.bienici.com/annonce/iad-france-2168153",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": false,
-"parking_option": false,
-"ext_source": "description",
-"park_source": null,
-"assouplissements": [
-"sans parking"
-],
-"publie": "2026-11-25T20:58:35.869Z",
-"deja_propose": "2026-11-26",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:ag752861-501251618",
-"sources": [
-"bienici"
-],
-"loyer": 894,
-"pieces": 2,
-"surface": 33,
-"arr": 5,
-"quartier": "Saint-Pierre",
-"agence": "IMMOJEUNE",
-"url_agence": "https://www.google.com/search?q=IMMOJEUNE%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "656",
-"url_bienici": "https://www.bienici.com/annonce/ag752861-501251618",
-"url_figaro": null,
-"exterieur": null,
-"parking": true,
-"parking_option": false,
-"ext_source": null,
-"park_source": "description",
-"assouplissements": [
-"sans balcon ni terrasse"
-],
-"publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-02",
+"dispo": "2026-12-03",
 "dispo_source": "description",
 "parfait_pp": false
 }
