@@ -1,13 +1,13 @@
 {
-"genere": "2026-12-03T14:35:52+00:00",
+"genere": "2026-12-04T14:36:09+00:00",
 "lues": {
-"bienici": 431,
+"bienici": 446,
 "figaro": 0
 },
 "echecs": [
 "Le Figaro"
 ],
-"parfaits": 53,
+"parfaits": 55,
 "parfaits_pp": 5,
 "criteres": {
 "pieces": [
@@ -219,6 +219,33 @@
 "parfait_pp": false
 },
 {
+"id": "bi:iad-france-2169112",
+"sources": [
+"bienici"
+],
+"loyer": 803.1,
+"pieces": 2,
+"surface": 45,
+"arr": 10,
+"quartier": "La Timone",
+"agence": "IAD France / Julie Garnier",
+"url_agence": "https://bareme.iadfrance.fr/",
+"reference": "2169112",
+"url_bienici": "https://www.bienici.com/annonce/iad-france-2169112",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": true,
+"ext_source": "description",
+"park_source": "description",
+"assouplissements": [],
+"publie": "2026-12-02T13:56:36.909Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
 "id": "bi:apimo-7913818",
 "sources": [
 "bienici"
@@ -385,7 +412,7 @@
 "sources": [
 "bienici"
 ],
-"loyer": 786,
+"loyer": 780,
 "pieces": 2,
 "surface": 41.38,
 "arr": 9,
@@ -402,7 +429,7 @@
 "park_source": "annonce",
 "assouplissements": [],
 "publie": "2026-11-06T19:13:28.883Z",
-"deja_propose": null,
+"deja_propose": "2026-12-03",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -472,7 +499,7 @@
 "arr": 9,
 "quartier": "Sainte-Marguerite",
 "agence": "GUIS IMMOBILIER",
-"url_agence": "https://www.stein-immo.fr/",
+"url_agence": "https://www.google.com/search?q=GUIS%20IMMOBILIER%20agence%20immobili%C3%A8re%20Marseille",
 "reference": "LO018260506",
 "url_bienici": "https://www.bienici.com/annonce/ag135026-552041396",
 "url_figaro": null,
@@ -565,7 +592,7 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-12-03",
+"dispo": "2026-12-04",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -645,34 +672,34 @@
 "park_source": "annonce",
 "assouplissements": [],
 "publie": "2026-12-02T18:56:08.070Z",
-"deja_propose": null,
+"deja_propose": "2026-12-03",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
 },
 {
-"id": "bi:ag313862-556807379",
+"id": "bi:ag440414-564781373",
 "sources": [
 "bienici"
 ],
-"loyer": 856.12,
+"loyer": 864,
 "pieces": 2,
-"surface": 42,
+"surface": 41,
 "arr": 8,
-"quartier": "Sainte-Anne",
-"agence": "CREDIT AGRICOLE IMMOBILIER SERVICES",
-"url_agence": "https://www.google.com/search?q=CREDIT%20AGRICOLE%20IMMOBILIER%20SERVICES%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "515634",
-"url_bienici": "https://www.bienici.com/annonce/ag313862-556807379",
+"quartier": "Pointe Rouge",
+"agence": "Proprietes Privees - Sylvie HOUZE",
+"url_agence": "https://www.google.com/search?q=Proprietes%20Privees%20-%20Sylvie%20HOUZE%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "445524SYLH",
+"url_bienici": "https://www.bienici.com/annonce/ag440414-564781373",
 "url_figaro": null,
-"exterieur": "balcon",
+"exterieur": "terrasse",
 "parking": true,
 "parking_option": false,
 "ext_source": "description",
 "park_source": "description",
 "assouplissements": [],
-"publie": "2026-10-29T23:25:07.094Z",
-"deja_propose": "2026-11-25",
+"publie": "2026-12-03T21:20:39.464Z",
+"deja_propose": null,
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -867,6 +894,60 @@
 "parfait_pp": false
 },
 {
+"id": "bi:ag343928-564946922",
+"sources": [
+"bienici"
+],
+"loyer": 743.48,
+"pieces": 2,
+"surface": 39,
+"arr": 12,
+"quartier": "Saint-Julien",
+"agence": "Orpi C'Immo Beaux Arts",
+"url_agence": "https://static.orpi.com/",
+"reference": "ES23-2JW-SN5",
+"url_bienici": "https://www.bienici.com/annonce/ag343928-564946922",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-12-04T14:19:01.859Z",
+"deja_propose": null,
+"dispo": "2026-12-23",
+"dispo_source": "annonce",
+"parfait_pp": false
+},
+{
+"id": "bi:era-2-55694111",
+"sources": [
+"bienici"
+],
+"loyer": 775,
+"pieces": 2,
+"surface": 42,
+"arr": 14,
+"quartier": "Le Merlan",
+"agence": "ERA VP IMMO",
+"url_agence": "https://www.google.com/search?q=ERA%20VP%20IMMO%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "3598",
+"url_bienici": "https://www.bienici.com/annonce/era-2-55694111",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "description",
+"park_source": "description",
+"assouplissements": [],
+"publie": "2026-12-03T19:34:39.353Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
 "id": "bi:century-21-202_830_20030",
 "sources": [
 "bienici"
@@ -894,33 +975,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:citya-immobilier-16802-GES81660012-59",
-"sources": [
-"bienici"
-],
-"loyer": 775.52,
-"pieces": 2,
-"surface": 41.22,
-"arr": 14,
-"quartier": "Saint-Barthélémy",
-"agence": "Citya Paradis",
-"url_agence": "https://www.citya.com/",
-"reference": "GES81660012-59",
-"url_bienici": "https://www.bienici.com/annonce/citya-immobilier-16802-GES81660012-59",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "description",
-"park_source": "description",
-"assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-12-02",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:hektor-comtesseciotat-56832",
 "sources": [
 "bienici"
@@ -943,7 +997,7 @@
 "assouplissements": [],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-03",
+"dispo": "2026-12-04",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1428,7 +1482,7 @@
 "park_source": "annonce",
 "assouplissements": [],
 "publie": "2026-12-02T17:07:28.724Z",
-"deja_propose": null,
+"deja_propose": "2026-12-03",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -1484,7 +1538,7 @@
 "sans parking"
 ],
 "publie": "2026-11-26T14:19:59.968Z",
-"deja_propose": null,
+"deja_propose": "2026-12-03",
 "dispo": "2026-11-19",
 "dispo_source": "annonce",
 "parfait_pp": false
@@ -1577,35 +1631,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:era-2-48153578",
-"sources": [
-"bienici"
-],
-"loyer": 620,
-"pieces": 2,
-"surface": 38.79,
-"arr": 5,
-"quartier": "La Conception",
-"agence": "ERA VL IMMOBILIER 13005",
-"url_agence": "https://www.google.com/search?q=ERA%20VL%20IMMOBILIER%2013005%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "VL30",
-"url_bienici": "https://www.bienici.com/annonce/era-2-48153578",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": false,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": null,
-"assouplissements": [
-"sans parking"
-],
-"publie": "2026-12-02T18:14:51.181Z",
-"deja_propose": null,
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:netty-pellegrin-appt-1088",
 "sources": [
 "bienici"
@@ -1629,38 +1654,9 @@
 "sans parking"
 ],
 "publie": "2026-12-03T13:00:34.700Z",
-"deja_propose": null,
+"deja_propose": "2026-12-03",
 "dispo": null,
 "dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:hektor-DALLAporta-938",
-"sources": [
-"bienici"
-],
-"loyer": 830,
-"pieces": 2,
-"surface": 30.01,
-"arr": 5,
-"quartier": "Baille",
-"agence": "Cabinet DALLAPORTA",
-"url_agence": "https://dallaportaimmobilier.la-boite-immo.com/",
-"reference": "174BAI1",
-"url_bienici": "https://www.bienici.com/annonce/hektor-DALLAporta-938",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": false,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": null,
-"assouplissements": [
-"sans parking"
-],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-25",
-"dispo": "2026-12-03",
-"dispo_source": "description",
 "parfait_pp": false
 }
 ]
