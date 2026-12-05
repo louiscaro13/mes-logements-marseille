@@ -1,13 +1,13 @@
 {
-"genere": "2026-12-04T14:36:09+00:00",
+"genere": "2026-12-05T14:35:40+00:00",
 "lues": {
-"bienici": 446,
+"bienici": 440,
 "figaro": 0
 },
 "echecs": [
 "Le Figaro"
 ],
-"parfaits": 55,
+"parfaits": 56,
 "parfaits_pp": 5,
 "criteres": {
 "pieces": [
@@ -240,7 +240,7 @@
 "park_source": "description",
 "assouplissements": [],
 "publie": "2026-12-02T13:56:36.909Z",
-"deja_propose": null,
+"deja_propose": "2026-12-04",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -327,33 +327,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:laforet-immo-facile-21270079",
-"sources": [
-"bienici"
-],
-"loyer": 846.2,
-"pieces": 3,
-"surface": 55.59,
-"arr": 4,
-"quartier": "Chutes Lavie",
-"agence": "Laforêt MARSEILLE 04",
-"url_agence": "https://www.google.com/search?q=Lafor%C3%AAt%20MARSEILLE%2004%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "3120",
-"url_bienici": "https://www.bienici.com/annonce/laforet-immo-facile-21270079",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-12-01",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:hektor-sogebrimo-7957",
 "sources": [
 "bienici"
@@ -430,6 +403,33 @@
 "assouplissements": [],
 "publie": "2026-11-06T19:13:28.883Z",
 "deja_propose": "2026-12-03",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:hektor-ibh-immo-18359",
+"sources": [
+"bienici"
+],
+"loyer": 820,
+"pieces": 2,
+"surface": 44.59,
+"arr": 9,
+"quartier": "Sainte-Marguerite",
+"agence": "IBH",
+"url_agence": "https://www.ibh-immobilier.com/",
+"reference": "8411",
+"url_bienici": "https://www.bienici.com/annonce/hektor-ibh-immo-18359",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "description",
+"assouplissements": [],
+"publie": "2026-12-04T15:32:19.512Z",
+"deja_propose": null,
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -592,7 +592,7 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-12-04",
+"dispo": "2026-12-05",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -699,7 +699,7 @@
 "park_source": "description",
 "assouplissements": [],
 "publie": "2026-12-03T21:20:39.464Z",
-"deja_propose": null,
+"deja_propose": "2026-12-04",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -915,36 +915,9 @@
 "park_source": "annonce",
 "assouplissements": [],
 "publie": "2026-12-04T14:19:01.859Z",
-"deja_propose": null,
+"deja_propose": "2026-12-04",
 "dispo": "2026-12-23",
 "dispo_source": "annonce",
-"parfait_pp": false
-},
-{
-"id": "bi:era-2-55694111",
-"sources": [
-"bienici"
-],
-"loyer": 775,
-"pieces": 2,
-"surface": 42,
-"arr": 14,
-"quartier": "Le Merlan",
-"agence": "ERA VP IMMO",
-"url_agence": "https://www.google.com/search?q=ERA%20VP%20IMMO%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "3598",
-"url_bienici": "https://www.bienici.com/annonce/era-2-55694111",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "description",
-"park_source": "description",
-"assouplissements": [],
-"publie": "2026-12-03T19:34:39.353Z",
-"deja_propose": null,
-"dispo": null,
-"dispo_source": null,
 "parfait_pp": false
 },
 {
@@ -975,6 +948,60 @@
 "parfait_pp": false
 },
 {
+"id": "bi:citya-immobilier-16802-GES81660012-59",
+"sources": [
+"bienici"
+],
+"loyer": 775.52,
+"pieces": 2,
+"surface": 41.22,
+"arr": 14,
+"quartier": "Saint-Barthélémy",
+"agence": "Citya Paradis",
+"url_agence": "https://www.citya.com/",
+"reference": "GES81660012-59",
+"url_bienici": "https://www.bienici.com/annonce/citya-immobilier-16802-GES81660012-59",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "description",
+"park_source": "description",
+"assouplissements": [],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": "2026-12-02",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:era-2-24129792",
+"sources": [
+"bienici"
+],
+"loyer": 797.01,
+"pieces": 2,
+"surface": 42.44,
+"arr": 12,
+"quartier": "Les Trois Lucs",
+"agence": "ERA AGENCE DES 3 LUCS",
+"url_agence": "https://www.google.com/search?q=ERA%20AGENCE%20DES%203%20LUCS%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "1647-RG",
+"url_bienici": "https://www.bienici.com/annonce/era-2-24129792",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "description",
+"park_source": "description",
+"assouplissements": [],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": null,
+"dispo": "2026-05-01",
+"dispo_source": "description",
+"parfait_pp": false
+},
+{
 "id": "bi:hektor-comtesseciotat-56832",
 "sources": [
 "bienici"
@@ -997,7 +1024,7 @@
 "assouplissements": [],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-04",
+"dispo": "2026-12-05",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1626,35 +1653,6 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-12-02",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:netty-pellegrin-appt-1088",
-"sources": [
-"bienici"
-],
-"loyer": 731,
-"pieces": 2,
-"surface": 55,
-"arr": 5,
-"quartier": "La Conception",
-"agence": "CABINET PELLEGRIN",
-"url_agence": "https://www.google.com/search?q=CABINET%20PELLEGRIN%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "LA1088-PELLEGRIN",
-"url_bienici": "https://www.bienici.com/annonce/netty-pellegrin-appt-1088",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": false,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": null,
-"assouplissements": [
-"sans parking"
-],
-"publie": "2026-12-03T13:00:34.700Z",
-"deja_propose": "2026-12-03",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
