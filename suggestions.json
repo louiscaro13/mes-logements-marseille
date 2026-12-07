@@ -1,13 +1,13 @@
 {
-"genere": "2026-12-06T14:35:59+00:00",
+"genere": "2026-12-07T14:35:56+00:00",
 "lues": {
-"bienici": 440,
+"bienici": 448,
 "figaro": 0
 },
 "echecs": [
 "Le Figaro"
 ],
-"parfaits": 56,
+"parfaits": 51,
 "parfaits_pp": 5,
 "criteres": {
 "pieces": [
@@ -300,60 +300,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:gedeon-23665629",
-"sources": [
-"bienici"
-],
-"loyer": 790,
-"pieces": 2,
-"surface": 53,
-"arr": 4,
-"quartier": "Les Chartreux",
-"agence": "CABINET AURIOL",
-"url_agence": "https://www.google.com/search?q=CABINET%20AURIOL%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "1230",
-"url_bienici": "https://www.bienici.com/annonce/gedeon-23665629",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": true,
-"ext_source": "annonce",
-"park_source": "description",
-"assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-25",
-"dispo": "2026-12-03",
-"dispo_source": "annonce",
-"parfait_pp": false
-},
-{
-"id": "bi:hektor-sogebrimo-7957",
-"sources": [
-"bienici"
-],
-"loyer": 895,
-"pieces": 3,
-"surface": 53,
-"arr": 4,
-"quartier": "Chutes Lavie",
-"agence": "CABINET LAUGIER-FINE",
-"url_agence": "https://laugierfine.immo/",
-"reference": "T3 Camille Flammarion",
-"url_bienici": "https://www.bienici.com/annonce/hektor-sogebrimo-7957",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "description",
-"assouplissements": [],
-"publie": "2026-12-01T09:33:12.835Z",
-"deja_propose": "2026-12-01",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:hektor-projetimgest-2740",
 "sources": [
 "bienici"
@@ -592,35 +538,8 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-12-06",
+"dispo": "2026-12-07",
 "dispo_source": "description",
-"parfait_pp": false
-},
-{
-"id": "bi:iad-france-2159637",
-"sources": [
-"bienici"
-],
-"loyer": 770.81,
-"pieces": 2,
-"surface": 40,
-"arr": 2,
-"quartier": "Euroméditerranée",
-"agence": "IAD France / Caroline Nalin",
-"url_agence": "https://bareme.iadfrance.fr/",
-"reference": "2159637",
-"url_bienici": "https://www.bienici.com/annonce/iad-france-2159637",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "2026-11-18T18:55:48.268Z",
-"deja_propose": "2026-11-29",
-"dispo": null,
-"dispo_source": null,
 "parfait_pp": false
 },
 {
@@ -1024,7 +943,7 @@
 "assouplissements": [],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-06",
+"dispo": "2026-12-07",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1353,33 +1272,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:hektor-immofabio-336",
-"sources": [
-"bienici"
-],
-"loyer": 860,
-"pieces": 2,
-"surface": 41.26,
-"arr": 13,
-"quartier": "Saint-Just",
-"agence": "IMMO FABIO",
-"url_agence": "https://www.immofabio.fr/",
-"reference": "012025",
-"url_bienici": "https://www.bienici.com/annonce/hektor-immofabio-336",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "description",
-"assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-25",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:ag130161-560978648",
 "sources": [
 "bienici"
@@ -1455,33 +1347,6 @@
 "park_source": "annonce",
 "assouplissements": [],
 "publie": "2026-10-08T15:36:03.685Z",
-"deja_propose": "2026-11-25",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:era-2-51710736",
-"sources": [
-"bienici"
-],
-"loyer": 895,
-"pieces": 2,
-"surface": 47,
-"arr": 12,
-"quartier": "Les Caillols",
-"agence": "ERA SUDESTIMMO",
-"url_agence": "https://www.google.com/search?q=ERA%20SUDESTIMMO%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "SM800",
-"url_bienici": "https://www.bienici.com/annonce/era-2-51710736",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
 "dispo": null,
 "dispo_source": null,
@@ -1653,6 +1518,151 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-12-02",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:netty-pellegrin-appt-1088",
+"sources": [
+"bienici"
+],
+"loyer": 731,
+"pieces": 2,
+"surface": 55,
+"arr": 5,
+"quartier": "La Conception",
+"agence": "CABINET PELLEGRIN",
+"url_agence": "https://www.google.com/search?q=CABINET%20PELLEGRIN%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "LA1088-PELLEGRIN",
+"url_bienici": "https://www.bienici.com/annonce/netty-pellegrin-appt-1088",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": false,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-12-03T13:00:34.700Z",
+"deja_propose": "2026-12-03",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:hektor-DALLAporta-938",
+"sources": [
+"bienici"
+],
+"loyer": 830,
+"pieces": 2,
+"surface": 30.01,
+"arr": 5,
+"quartier": "Baille",
+"agence": "Cabinet DALLAPORTA",
+"url_agence": "https://dallaportaimmobilier.la-boite-immo.com/",
+"reference": "174BAI1",
+"url_bienici": "https://www.bienici.com/annonce/hektor-DALLAporta-938",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": false,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": "2026-11-25",
+"dispo": "2026-12-07",
+"dispo_source": "description",
+"parfait_pp": false
+},
+{
+"id": "bi:apimo-87635896",
+"sources": [
+"bienici"
+],
+"loyer": 850,
+"pieces": 2,
+"surface": 29.34,
+"arr": 5,
+"quartier": "Le Camas",
+"agence": "Dakey's",
+"url_agence": "https://www.google.com/search?q=Dakey%27s%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "87635896",
+"url_bienici": "https://www.bienici.com/annonce/apimo-87635896",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": false,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-11-26T20:44:57.138Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:gedeon-34259572",
+"sources": [
+"bienici"
+],
+"loyer": 850,
+"pieces": 2,
+"surface": 41,
+"arr": 5,
+"quartier": "Baille",
+"agence": "CABINET AURIOL",
+"url_agence": "https://www.miralles-immo.fr/",
+"reference": "2271",
+"url_bienici": "https://www.bienici.com/annonce/gedeon-34259572",
+"url_figaro": null,
+"exterieur": null,
+"parking": true,
+"parking_option": false,
+"ext_source": null,
+"park_source": "annonce",
+"assouplissements": [
+"sans balcon ni terrasse"
+],
+"publie": "2026-11-24T11:30:48.841Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:iad-france-2168153",
+"sources": [
+"bienici"
+],
+"loyer": 865,
+"pieces": 2,
+"surface": 59.27,
+"arr": 5,
+"quartier": "Le Camas",
+"agence": "IAD France / Romain Boussac",
+"url_agence": "https://bareme.iadfrance.fr/",
+"reference": "2168153",
+"url_bienici": "https://www.bienici.com/annonce/iad-france-2168153",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": false,
+"parking_option": false,
+"ext_source": "description",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-11-25T20:58:35.869Z",
+"deja_propose": "2026-11-26",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
