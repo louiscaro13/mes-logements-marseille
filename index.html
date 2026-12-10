@@ -819,6 +819,26 @@ legend{font-weight:600;padding:0 6px;font-size:13.5px}
 .tier.a{background:var(--surface-2);border:1px solid var(--border);color:var(--text-2);font-weight:500}
 .item.sug{cursor:default}
 .item.sug .acts{display:flex;gap:8px;flex-wrap:wrap}
+.mbrooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:14px}
+.mbroom h3{margin:0 0 4px;font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mbroom .prog{height:6px;background:var(--surface-2);border-radius:99px;overflow:hidden;margin:6px 0 10px}
+.mbroom .prog i{display:block;height:100%;background:var(--s3);border-radius:99px}
+.mbrow{display:grid;grid-template-columns:1fr auto;gap:6px 10px;padding:9px 0;border-top:1px solid var(--border)}
+.mbrow .nm{font-weight:500}.mbrow .nm small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.mbrow.ok .nm,.mbrow.cmd .nm{color:var(--text-2)}
+.mbrow.ok .nm>span{text-decoration:line-through}
+.mbst{display:flex;gap:3px;background:var(--bg);border:1px solid var(--border);border-radius:9px;padding:2px;height:max-content}
+.mbst button{border:0;background:transparent;padding:4px 8px;border-radius:7px;cursor:pointer;font-size:12px;color:var(--text-2);white-space:nowrap}
+.mbst button.on[data-v="todo"]{background:var(--surface);color:var(--text);font-weight:600;box-shadow:var(--shadow)}
+.mbst button.on[data-v="cmd"]{background:var(--s4);color:#1a1200;font-weight:600}
+.mbst button.on[data-v="ok"]{background:var(--s3);color:#fff;font-weight:600}
+.mbline{grid-column:1/-1;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.mbline input{border:1px solid var(--border);background:var(--bg);border-radius:8px;padding:5px 8px;font-size:12.5px}
+.mbline input[data-f="lien"]{flex:1;min-width:160px}.mbline input[data-f="prix"]{width:80px}
+.mbline a{font-size:12.5px;white-space:nowrap}
+.mbline .x{border:0;background:none;color:var(--muted);cursor:pointer;font-size:12px}.mbline .x:hover{color:var(--danger)}
+.mbadd{display:flex;gap:6px;margin-top:10px}.mbadd input{flex:1;border:1px solid var(--border);background:var(--bg);border-radius:8px;padding:6px 9px}
+@media (max-width:900px){.mbrooms{grid-template-columns:1fr}}
 .item.dup{border-style:dashed;opacity:.8}
 .ro .mfoot>*:not(#bCancel),.ro .addc,.ro .cmt button,.ro #bDetect,.ro #bClaude,.ro #detectHint,.ro #bResetPos,.ro #mDup .btn{display:none!important}
 .ro .fld:has(textarea[name=texte]){display:none}
@@ -854,7 +874,7 @@ legend{font-weight:600;padding:0 6px;font-size:13.5px}
 <body>
 <header><div class="hwrap">
   <div class="brand">🏠 Mes logements <small>Marseille</small></div>
-  <nav><a href="#tableau-de-bord" data-v="tableau-de-bord">Tableau de bord</a><a href="#annonces" data-v="annonces">Annonces</a><a href="#suggestions" data-v="suggestions" id="navSug" hidden>✨ Suggestions</a></nav>
+  <nav><a href="#tableau-de-bord" data-v="tableau-de-bord">Tableau de bord</a><a href="#annonces" data-v="annonces">Annonces</a><a href="#suggestions" data-v="suggestions" id="navSug" hidden>✨ Suggestions</a><a href="#meubles" data-v="meubles">🛋️ Meubles</a></nav>
   <div class="spacer"></div>
   <button class="btn" id="btnImport" hidden title="Charger les annonces d'un fichier « Version à partager »">📥 Importer un fichier</button>
   <input type="file" id="fileImport" accept=".html,.htm,.json" hidden>
@@ -891,6 +911,13 @@ legend{font-weight:600;padding:0 6px;font-size:13.5px}
       <div class="card"><h2>Loyers (charges comprises)</h2><div class="feat" id="rent"></div></div>
       <div class="card"><h2>Par arrondissement</h2><div id="chArr"></div></div>
     </div>
+  </section>
+
+  <section class="view" id="v-meubles">
+    <div class="sughead"><div><h2 style="margin:0">Meubles et équipement</h2><div class="hint">Liste conseillée pour un logement non meublé, triée par pièce. Collez le lien Leboncoin, indiquez le prix, et cochez quand c'est commandé ou déjà chez vous.</div></div>
+      <div class="filters" style="margin:0"><select id="mbFilter"><option value="">Tout afficher</option><option value="todo">🔍 À trouver</option><option value="cmd">🛒 Commandé</option><option value="ok">✅ Déjà chez moi</option></select><button class="btn sm" id="mbShowHidden">Réafficher les retirés</button></div></div>
+    <div class="tiles" id="mbTiles" style="margin-top:14px"></div>
+    <div id="mbRooms" class="mbrooms"></div>
   </section>
 
   <section class="view" id="v-suggestions">
@@ -1307,7 +1334,106 @@ function renderList(){
       <div class="foot"><div class="links">${su?`<a href="${esc(su)}" target="_blank" rel="noopener">SeLoger ↗</a>`:""}${au?`<a href="${esc(au)}" target="_blank" rel="noopener">${esc(x.agence||host(au)||"Agence")} ↗</a>`:(x.agence?`<span>${esc(x.agence)}</span>`:"")}</div><span>💬 ${nC} · ${esc(x.maj?"modifié le "+fmtShort(x.maj):"")}</span></div>
     </div>`;}).join("") : `<div class="empty">${items.length?"Aucune annonce ne correspond aux filtres.":"Aucune annonce pour l'instant. Cliquez sur « Ajouter une annonce »."}</div>`;
 }
-function renderAll(){ computeDups(); renderDupNotice(); renderDash(); renderPins(); renderList(); renderSug(); }
+function renderAll(){ computeDups(); renderDupNotice(); renderDash(); renderPins(); renderList(); renderSug(); renderMeubles(); }
+
+/* ---------- Meubles (liste par pièce, partagée) ---------- */
+// [pièce, nom, conseil]
+const MEUBLES_CONSEIL = [
+ ["Cuisine","Réfrigérateur-congélateur","Rarement fourni en location vide"],["Cuisine","Plaques de cuisson","Seulement si la cuisine n'est pas équipée"],["Cuisine","Four ou micro-ondes combiné",""],
+ ["Cuisine","Lave-vaisselle","Si un emplacement est prévu"],["Cuisine","Bouilloire et cafetière",""],["Cuisine","Batterie de cuisine (poêles, casseroles)",""],["Cuisine","Vaisselle, verres et couverts",""],
+ ["Cuisine","Ustensiles (planche, couteaux, passoire…)",""],["Cuisine","Poubelle de tri",""],["Cuisine","Desserte ou meuble de rangement","Si peu de placards"],
+ ["Salon / séjour","Canapé",""],["Salon / séjour","Table à manger et chaises","Si pas de coin repas dans la cuisine"],["Salon / séjour","Table basse",""],["Salon / séjour","Meuble TV",""],
+ ["Salon / séjour","Télévision ou vidéoprojecteur",""],["Salon / séjour","Bibliothèque ou étagères",""],["Salon / séjour","Tapis",""],["Salon / séjour","Lampadaire et luminaires","Les logements vides n'ont souvent que des douilles"],
+ ["Salon / séjour","Rideaux ou voilages",""],
+ ["Chambre","Lit (cadre et sommier)",""],["Chambre","Matelas","Plutôt neuf qu'en occasion"],["Chambre","Couette, oreillers et linge de lit",""],["Chambre","Tables de chevet",""],["Chambre","Lampes de chevet",""],
+ ["Chambre","Armoire ou penderie","Si pas de placard intégré"],["Chambre","Commode",""],["Chambre","Rideaux occultants",""],["Chambre","Miroir sur pied",""],
+ ["Salle de bain","Lave-linge","Vérifier l'emplacement et l'arrivée d'eau"],["Salle de bain","Étendoir à linge",""],["Salle de bain","Colonne ou meuble de rangement",""],["Salle de bain","Serviettes et tapis de bain",""],
+ ["Salle de bain","Panier à linge",""],["Salle de bain","Rideau de douche","Si baignoire sans paroi"],
+ ["Entrée","Meuble à chaussures",""],["Entrée","Portemanteau",""],["Entrée","Miroir",""],
+ ["Terrasse / balcon","Table d'extérieur",""],["Terrasse / balcon","Chaises ou fauteuils d'extérieur",""],["Terrasse / balcon","Parasol ou voile d'ombrage","Indispensable au soleil de Marseille"],
+ ["Terrasse / balcon","Plantes et jardinières",""],["Terrasse / balcon","Éclairage solaire ou guirlande",""],["Terrasse / balcon","Coffre de rangement extérieur",""],
+ ["Bureau","Bureau",""],["Bureau","Chaise de bureau",""],["Bureau","Lampe de bureau",""],
+ ["Ménage et divers","Aspirateur",""],["Ménage et divers","Balai, serpillière et seau",""],["Ménage et divers","Fer et table à repasser",""],["Ménage et divers","Boîte à outils et perceuse",""],
+ ["Ménage et divers","Multiprises et rallonges",""],["Ménage et divers","Ampoules",""],["Ménage et divers","Détecteur de fumée","Obligatoire ; normalement fourni par le propriétaire"],
+];
+const PIECES=["Cuisine","Salon / séjour","Chambre","Salle de bain","Entrée","Terrasse / balcon","Bureau","Ménage et divers"];
+const mbKey = n => "c-"+norm(n).replace(/ /g,"-").slice(0,50);
+let MEUBLES={}; // id -> {piece, nom, conseil?, etat:"todo"|"cmd"|"ok", lien, prix, retire, perso}
+let mbShowHidden=false, MB_LS="meubles-local";
+function mbList(){
+  const out=MEUBLES_CONSEIL.map(([piece,nom,conseil])=>{ const id=mbKey(nom); return {id,piece,nom,conseil,etat:"todo",lien:"",prix:null,...(MEUBLES[id]||{}),id}; });
+  for(const [id,m] of Object.entries(MEUBLES)) if(m.perso) out.push({etat:"todo",lien:"",prix:null,...m,id});
+  return out;
+}
+async function mbSave(id, patch, champ){
+  const base=mbList().find(m=>m.id===id)||{};
+  const m={...base,...patch,maj:new Date().toISOString()}; delete m.id;
+  MEUBLES[id]=m;
+  if(champ) mbTiles(); else renderMeubles(true); // saisie dans un champ : seuls les totaux sont mis à jour
+  try{
+    if(SUPA){ await queueWrite("meuble_"+id, async()=>{ const {error}=await SUPA.from("logements").upsert({id:"meuble_"+id,data:m,maj:m.maj}); if(error) throw error; }); }
+    else if(localMode){ try{ localStorage.setItem(MB_LS,JSON.stringify(MEUBLES)); }catch{} }
+    else if(DB){ await queueWrite("meuble_"+id,()=>DB.collection("meubles").doc(id).set(m)); }
+  }catch{ toast("Échec de l'enregistrement du meuble, réessayez."); }
+}
+async function mbDelete(id){
+  delete MEUBLES[id]; renderMeubles(true);
+  try{
+    if(SUPA){ await queueWrite("meuble_"+id, async()=>{ const {error}=await SUPA.from("logements").delete().eq("id","meuble_"+id); if(error) throw error; }); }
+    else if(localMode){ try{ localStorage.setItem(MB_LS,JSON.stringify(MEUBLES)); }catch{} }
+    else if(DB){ await queueWrite("meuble_"+id,()=>DB.collection("meubles").doc(id).delete()); }
+  }catch{ toast("Échec de la suppression."); }
+}
+function mbTiles(){
+  const vis=mbList().filter(m=>!m.retire);
+  const nb=k=>vis.filter(m=>m.etat===k).length, sum=k=>vis.filter(m=>m.etat===k&&+m.prix>0).reduce((s,m)=>s+ +m.prix,0);
+  const repere=vis.filter(m=>m.etat==="todo"&&+m.prix>0);
+  $("#mbTiles").innerHTML=[["À trouver",nb("todo"),repere.length?`${fmtEur(repere.reduce((s,m)=>s+ +m.prix,0))} repérés (${repere.length})`:"collez des liens Leboncoin"],
+    ["🛒 Commandé",nb("cmd"),sum("cmd")?fmtEur(sum("cmd"))+" dépensés":""],["✅ Déjà chez moi",nb("ok"),""],
+    ["Avancement",vis.length?Math.round((nb("cmd")+nb("ok"))/vis.length*100)+" %":"–",`${nb("cmd")+nb("ok")} sur ${vis.length}`]]
+    .map(([l,v,sub])=>`<div class="card tile"><div class="lbl">${esc(l)}</div><div class="val">${esc(v)}</div><div class="sub">${esc(sub)}</div></div>`).join("");
+}
+function renderMeubles(force){
+  const root=$("#mbRooms"); if(!root) return;
+  mbTiles();
+  // ne pas effacer un champ en cours de saisie (rechargement automatique)
+  if(!force && root.contains(document.activeElement) && document.activeElement.tagName==="INPUT") return;
+  const f=$("#mbFilter").value, all=mbList();
+  $("#mbShowHidden").hidden=!all.some(m=>m.retire); $("#mbShowHidden").textContent=mbShowHidden?"Cacher les retirés":"Réafficher les retirés";
+  const pieces=[...PIECES,...new Set(all.map(m=>m.piece).filter(p=>!PIECES.includes(p)))];
+  root.innerHTML=pieces.map(p=>{
+    const rows=all.filter(m=>m.piece===p && (mbShowHidden||!m.retire) && (!f||m.etat===f));
+    const tot=all.filter(m=>m.piece===p&&!m.retire), done=tot.filter(m=>m.etat!=="todo").length;
+    if(!rows.length && f) return "";
+    return `<div class="card mbroom"><h3><span>${esc(p)}</span><span class="count">${done}/${tot.length}</span></h3><div class="prog"><i style="width:${tot.length?done/tot.length*100:0}%"></i></div>
+      ${rows.map(m=>{ const u=safeUrl(m.lien||""); return `<div class="mbrow ${m.etat}" data-mb="${esc(m.id)}" style="${m.retire?"opacity:.5":""}">
+        <div class="nm"><span>${esc(m.nom)}</span>${m.conseil?`<small>${esc(m.conseil)}</small>`:""}</div>
+        <div class="mbst">${[["todo","À trouver"],["cmd","🛒 Commandé"],["ok","✅ J'ai"]].map(([v,l])=>`<button type="button" data-v="${v}" class="${m.etat===v?"on":""}">${l}</button>`).join("")}</div>
+        <div class="mbline"><input data-f="lien" type="url" placeholder="Lien Leboncoin (ou autre)" value="${esc(m.lien||"")}"><input data-f="prix" type="number" min="0" step="1" placeholder="Prix €" value="${m.prix!=null?esc(m.prix):""}">
+          ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Voir ↗</a>`:""}
+          ${m.perso?`<button class="x" data-mbdel title="Supprimer">Supprimer</button>`:`<button class="x" data-mbhide>${m.retire?"Remettre":"Pas besoin"}</button>`}</div>
+      </div>`; }).join("") || '<div class="empty">Rien dans ce filtre.</div>'}
+      <div class="mbadd"><input placeholder="Ajouter un meuble dans « ${esc(p)} »" data-mbnew="${esc(p)}"><button class="btn sm" data-mbadd="${esc(p)}">Ajouter</button></div></div>`;
+  }).join("");
+}
+$("#mbRooms").addEventListener("click",e=>{
+  const row=e.target.closest("[data-mb]"), id=row&&row.dataset.mb;
+  const st=e.target.closest(".mbst button"); if(st&&id){ mbSave(id,{etat:st.dataset.v}); return; }
+  if(e.target.closest("[data-mbhide]")&&id){ const m=mbList().find(x=>x.id===id); mbSave(id,{retire:!m.retire}); return; }
+  if(e.target.closest("[data-mbdel]")&&id){ mbDelete(id); return; }
+  const add=e.target.closest("[data-mbadd]");
+  if(add){ const inp=add.previousElementSibling, nom=inp.value.trim(); if(!nom) return; mbSave("p-"+uid(),{piece:add.dataset.mbadd,nom:nom.slice(0,120),perso:true,etat:"todo"}); }
+});
+$("#mbRooms").addEventListener("keydown",e=>{ if(e.key==="Enter"&&e.target.dataset.mbnew!==undefined){ e.preventDefault(); e.target.nextElementSibling.click(); } });
+$("#mbRooms").addEventListener("change",e=>{
+  const row=e.target.closest("[data-mb]"), f=e.target.dataset.f; if(!row||!f) return;
+  const v=e.target.value.trim();
+  if(f==="lien"){ if(v&&!safeUrl(v)){ toast("Lien invalide : il doit commencer par https://"); return; } mbSave(row.dataset.mb,{lien:v.slice(0,500)},true); }
+  if(f==="prix") mbSave(row.dataset.mb,{prix:v===""?null:Math.max(0,Math.round(+v))},true);
+});
+$("#mbRooms").addEventListener("focusout",()=>setTimeout(()=>{ if(!$("#mbRooms").contains(document.activeElement)) renderMeubles(); },50));
+$("#mbFilter").onchange=()=>renderMeubles(true);
+$("#mbShowHidden").onclick=()=>{ mbShowHidden=!mbShowHidden; renderMeubles(true); };
 
 /* ---------- Suggestions du jour (fichier suggestions.json publié chaque jour sur le site) ---------- */
 let SUG=null, sugShown=10;
@@ -1559,13 +1685,14 @@ F.addEventListener("submit",async e=>{
 $("#fStatus").innerHTML += STATUSES.map(s=>`<option value="${s.id}">${s.icon} ${esc(s.label)}</option>`).join("");
 for(let a=1;a<=16;a++){ $("#fArr").innerHTML+=`<option value="${a}">${ARR_LBL(a)} arrondissement</option>`; F.elements.arr.innerHTML+=`<option value="${a}">${ARR_LBL(a)} arrondissement (130${String(a).padStart(2,"0")})</option>`; }
 $("#dlQ").innerHTML = PLACES.filter(p=>!p.alias||!QUARTIERS.some(q=>norm(q[0])===p.k)).map(p=>`<option value="${esc(p.n)}">${ARR_LBL(p.a)}</option>`).join("");
-function route(){ const h=(location.hash||"").slice(1); const v=["annonces","suggestions"].includes(h)?h:"tableau-de-bord"; document.querySelectorAll(".view").forEach(s=>s.classList.toggle("on",s.id==="v-"+v)); document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.dataset.v===v)); if(v==="tableau-de-bord"&&map) setTimeout(()=>map.invalidateSize(),20); }
+function route(){ const h=(location.hash||"").slice(1); const v=["annonces","suggestions","meubles"].includes(h)?h:"tableau-de-bord"; document.querySelectorAll(".view").forEach(s=>s.classList.toggle("on",s.id==="v-"+v)); document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.dataset.v===v)); if(v==="tableau-de-bord"&&map) setTimeout(()=>map.invalidateSize(),20); }
 window.addEventListener("hashchange",route); route();
 initMap(); renderAll();
 
 function startLocal(msg){
   localMode=true; $("#btnImport").hidden=false; if(!window.claude) $("#btnExport").hidden=false;
   try{ items=JSON.parse(localStorage.getItem("logements-local")||"[]"); }catch{ items=[]; }
+  try{ MEUBLES=JSON.parse(localStorage.getItem(MB_LS)||"{}")||{}; }catch{ MEUBLES={}; }
   $("#banner").textContent=msg; renderAll();
 }
 /* ---------- Version autonome à partager (lecture seule) ---------- */
@@ -1586,6 +1713,7 @@ function startSnapshot(){
   localMode=true; LS_KEY="logements-copie-"+(SNAP.id||SNAP.date);
   let saved=null; try{ saved=JSON.parse(localStorage.getItem(LS_KEY)||"null"); }catch{}
   items=(Array.isArray(saved)?saved:(SNAP.items||[])).filter(x=>x&&x.id);
+  MB_LS="meubles-"+LS_KEY; try{ MEUBLES=JSON.parse(localStorage.getItem(MB_LS)||"{}")||{}; }catch{ MEUBLES={}; }
   $("#btnExport").hidden=false; $("#btnImport").hidden=false;
   if(SNAP.site){ $("#banner").textContent = items.length ? "Vos annonces sont enregistrées dans ce navigateur. Pour les transmettre, utilisez « Version à partager »." : "Bienvenue ! Ajoutez une annonce, ou chargez un fichier « Version à partager » avec « Importer un fichier ». Vos annonces restent enregistrées dans ce navigateur."; renderAll(); return; }
   const d=new Date(SNAP.date);
@@ -1612,7 +1740,8 @@ $("#login").addEventListener("submit",async e=>{
 async function loadAll(){
   const {data,error}=await SUPA.from("logements").select("id,data,maj");
   if(error){ $("#banner").textContent="Impossible de charger les annonces : "+error.message; return; }
-  items=data.map(r=>({...(r.data||{}),id:r.id,maj:r.maj||(r.data||{}).maj}));
+  MEUBLES={}; for(const r of data) if(r.id.startsWith("meuble_")) MEUBLES[r.id.slice(7)]=r.data||{};
+  items=data.filter(r=>!r.id.startsWith("meuble_")).map(r=>({...(r.data||{}),id:r.id,maj:r.maj||(r.data||{}).maj}));
   $("#banner").textContent=""; renderAll();
 }
 let reloadT=null; const scheduleReload=()=>{ clearTimeout(reloadT); reloadT=setTimeout(loadAll,400); };
@@ -1679,6 +1808,7 @@ $("#btnExport").onclick=async()=>{
   if(!db){ startLocal("Connectez-vous à claude.ai pour sauvegarder vos annonces. En attendant, elles sont gardées seulement dans ce navigateur."); return; }
   DB=db; COL=db.collection("logements");
   const timer=setTimeout(()=>{ if(!ready) $("#banner").textContent="Vos annonces ne sont pas encore joignables… nouvelle tentative en cours."; },10000);
+  db.collection("meubles").onSnapshot(snap=>{ MEUBLES={}; for(const d of snap.docs) if(d.exists) MEUBLES[d.id]=JSON.parse(JSON.stringify(d.data())); renderMeubles(); },()=>{});
   COL.onSnapshot(snap=>{
     items = snap.docs.filter(d=>d.exists).map(d=>({...JSON.parse(JSON.stringify(d.data())),id:d.id}));
     if(!snap.metadata.fromCache){ ready=true; clearTimeout(timer); $("#banner").textContent=""; }
