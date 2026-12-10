@@ -6,6 +6,7 @@
 <title>Mes logements à Marseille</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <style>/*LEAFLET_CSS*/</style>
 <style>
 :root{
@@ -157,6 +158,12 @@ legend{font-weight:600;padding:0 6px;font-size:13.5px}
 .tier.a{background:var(--surface-2);border:1px solid var(--border);color:var(--text-2);font-weight:500}
 .item.sug{cursor:default}
 .item.sug .acts{display:flex;gap:8px;flex-wrap:wrap}
+.planwrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start}
+#planSvg{width:100%;max-height:720px;touch-action:none;user-select:none;border-radius:10px;background:var(--surface)}
+#plan3d{width:min(620px,48vw);height:620px;border-radius:10px;overflow:hidden;background:var(--surface-2)}
+#plan3d[hidden]{display:none}
+@media (max-width:900px){.planwrap{grid-template-columns:1fr}#plan3d{width:100%;height:420px}}
+.mbline input[data-f="L"],.mbline input[data-f="P"],.mbline input[data-f="H"]{width:62px}
 .mbrooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:14px}
 .mbroom h3{margin:0 0 4px;font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:8px}
 .mbroom .prog{height:6px;background:var(--surface-2);border-radius:99px;overflow:hidden;margin:6px 0 10px}
@@ -255,6 +262,14 @@ legend{font-weight:600;padding:0 6px;font-size:13.5px}
     <div class="sughead"><div><h2 style="margin:0">Meubles et équipement</h2><div class="hint">Liste conseillée pour un logement non meublé, triée par pièce. Collez le lien Leboncoin, indiquez le prix, et cochez quand c'est commandé ou déjà chez vous.</div></div>
       <div class="filters" style="margin:0"><select id="mbFilter"><option value="">Tout afficher</option><option value="todo">🔍 À trouver</option><option value="cmd">🛒 Commandé</option><option value="ok">✅ Déjà chez moi</option></select><button class="btn sm" id="mbShowHidden">Réafficher les retirés</button></div></div>
     <div class="tiles" id="mbTiles" style="margin-top:14px"></div>
+    <div class="card" id="planCard" style="margin-bottom:16px">
+      <div class="sughead"><div><h2 style="margin:0">Plan de l'appartement</h2><div class="hint" id="planInfo"></div></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn sm" id="planReset">Recomposer automatiquement</button><button class="btn sm primary" id="plan3dBtn">🧊 Vue 3D</button></div></div>
+      <div class="hint" style="margin:6px 0">Indiquez les dimensions d'un meuble (largeur × profondeur × hauteur, en cm) dans la liste ci-dessous : il est placé automatiquement dans la bonne pièce, contre un mur, sans gêner les portes, fenêtres et passages (zones hachurées). Trait plein = commandé ou chez vous, pointillés = à trouver.</div>
+      <div id="planWarn" class="hint" style="color:var(--danger)"></div>
+      <div class="planwrap"><svg id="planSvg" viewBox="-30 -30 780 800" preserveAspectRatio="xMidYMid meet"></svg><div id="plan3d" hidden></div></div>
+      <div id="planSel" style="margin-top:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px"></div>
+    </div>
     <div id="mbRooms" class="mbrooms"></div>
   </section>
 
@@ -731,7 +746,7 @@ function mbTiles(){
 }
 function renderMeubles(force){
   const root=$("#mbRooms"); if(!root) return;
-  mbTiles();
+  mbTiles(); if(!PLAN_DRAG) renderPlan();
   // ne pas effacer un champ en cours de saisie (rechargement automatique)
   if(!force && root.contains(document.activeElement) && document.activeElement.tagName==="INPUT") return;
   const f=$("#mbFilter").value, all=mbList();
@@ -746,6 +761,7 @@ function renderMeubles(force){
         <div class="nm"><span>${esc(m.nom)}</span>${m.conseil?`<small>${esc(m.conseil)}</small>`:""}</div>
         <div class="mbst">${[["todo","À trouver"],["cmd","🛒 Commandé"],["ok","✅ J'ai"]].map(([v,l])=>`<button type="button" data-v="${v}" class="${m.etat===v?"on":""}">${l}</button>`).join("")}</div>
         <div class="mbline"><input data-f="lien" type="url" placeholder="Lien Leboncoin (ou autre)" value="${esc(m.lien||"")}"><input data-f="prix" type="number" min="0" step="1" placeholder="Prix €" value="${m.prix!=null?esc(m.prix):""}">
+          <input data-f="L" type="number" min="0" step="1" placeholder="L cm" title="Largeur (cm)" value="${m.L?esc(m.L):""}"><input data-f="P" type="number" min="0" step="1" placeholder="P cm" title="Profondeur (cm)" value="${m.P?esc(m.P):""}"><input data-f="H" type="number" min="0" step="1" placeholder="H cm" title="Hauteur (cm)" value="${m.H?esc(m.H):""}">
           ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Voir ↗</a>`:""}
           ${m.perso?`<button class="x" data-mbdel title="Supprimer">Supprimer</button>`:`<button class="x" data-mbhide>${m.retire?"Remettre":"Pas besoin"}</button>`}</div>
       </div>`; }).join("") || '<div class="empty">Rien dans ce filtre.</div>'}
@@ -766,9 +782,12 @@ $("#mbRooms").addEventListener("change",e=>{
   const v=e.target.value.trim();
   if(f==="lien"){ if(v&&!safeUrl(v)){ toast("Lien invalide : il doit commencer par https://"); return; } mbSave(row.dataset.mb,{lien:v.slice(0,500)},true); }
   if(f==="prix") mbSave(row.dataset.mb,{prix:v===""?null:Math.max(0,Math.round(+v))},true);
+  if(["L","P","H"].includes(f)){ mbSave(row.dataset.mb,{[f]:v===""?null:Math.min(600,Math.max(0,Math.round(+v)))},true); renderPlan(); }
 });
 $("#mbRooms").addEventListener("focusout",()=>setTimeout(()=>{ if(!$("#mbRooms").contains(document.activeElement)) renderMeubles(); },50));
 $("#mbFilter").onchange=()=>renderMeubles(true);
+/*PLAN_JS*/
+initPlan();
 $("#mbShowHidden").onclick=()=>{ mbShowHidden=!mbShowHidden; renderMeubles(true); };
 
 /* ---------- Suggestions du jour (fichier suggestions.json publié chaque jour sur le site) ---------- */

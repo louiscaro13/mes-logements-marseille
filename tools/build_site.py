@@ -10,7 +10,7 @@ SUPABASE = {"url": "https://chvagxyhghsvtjdxnfqd.supabase.co", "key": "sb_publis
 def r(n): return open(os.path.join(SRC, n), encoding="utf-8").read()
 
 s = r("app.html")
-full = s.replace("/*LEAFLET_CSS*/", r("leaflet.css")).replace("/*COMMUNES*/", r("communes.json")).replace("/*ARRS*/", r("arrondissements.json"))
+full = s.replace("/*PLAN_JS*/", r("plan.js")).replace("/*LEAFLET_CSS*/", r("leaflet.css")).replace("/*COMMUNES*/", r("communes.json")).replace("/*ARRS*/", r("arrondissements.json"))
 snap = json.dumps({"id": "site", "site": True, "date": "2026-11-19T00:00:00Z", "items": [], "supabase": SUPABASE})
 inj = ('<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js"></script>\n'
        '<script>window.__SNAPSHOT__=' + snap + ';</script>\n<script id="app">')
