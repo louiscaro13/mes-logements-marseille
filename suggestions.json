@@ -1,13 +1,13 @@
 {
-"genere": "2026-12-12T14:36:22+00:00",
+"genere": "2026-12-13T14:36:04+00:00",
 "lues": {
-"bienici": 451,
+"bienici": 448,
 "figaro": 0
 },
 "echecs": [
 "Le Figaro"
 ],
-"parfaits": 46,
+"parfaits": 45,
 "parfaits_pp": 5,
 "criteres": {
 "pieces": [
@@ -51,7 +51,7 @@
 "park_source": "annonce",
 "assouplissements": [],
 "publie": "2026-12-11T17:00:57.105Z",
-"deja_propose": null,
+"deja_propose": "2026-12-12",
 "dispo": "2027-01-05",
 "dispo_source": "annonce",
 "parfait_pp": true
@@ -570,33 +570,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:citya-immobilier-1282-GES15180153-93",
-"sources": [
-"bienici"
-],
-"loyer": 704.89,
-"pieces": 2,
-"surface": 28.03,
-"arr": 8,
-"quartier": "Le Rouet",
-"agence": "Citya Perier Immobilier",
-"url_agence": "https://www.citya.com/",
-"reference": "GES15180153-93",
-"url_bienici": "https://www.bienici.com/annonce/citya-immobilier-1282-GES15180153-93",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "description",
-"assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-25",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:ag132582-564455012",
 "sources": [
 "bienici"
@@ -646,7 +619,7 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-30",
-"dispo": "2026-12-12",
+"dispo": "2026-12-13",
 "dispo_source": "annonce",
 "parfait_pp": false
 },
@@ -695,8 +668,8 @@
 "exterieur": "terrasse",
 "parking": true,
 "parking_option": false,
-"ext_source": "description",
-"park_source": "description",
+"ext_source": "annonce",
+"park_source": "annonce",
 "assouplissements": [],
 "publie": "2026-12-03T21:20:39.464Z",
 "deja_propose": "2026-12-04",
@@ -753,8 +726,8 @@
 "park_source": "annonce",
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": null,
-"dispo": "2026-12-12",
+"deja_propose": "2026-12-12",
+"dispo": "2026-12-13",
 "dispo_source": "annonce",
 "parfait_pp": false
 },
@@ -779,7 +752,7 @@
 "ext_source": "annonce",
 "park_source": "annonce",
 "assouplissements": [],
-"publie": "2026-10-13T13:26:06.186Z",
+"publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-12-01",
 "dispo": null,
 "dispo_source": null,
@@ -807,7 +780,7 @@
 "park_source": "description",
 "assouplissements": [],
 "publie": "2026-12-11T14:50:43.647Z",
-"deja_propose": null,
+"deja_propose": "2026-12-12",
 "dispo": "2026-12-14",
 "dispo_source": "annonce",
 "parfait_pp": false
@@ -970,7 +943,7 @@
 "assouplissements": [],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-12",
+"dispo": "2026-12-13",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1213,7 +1186,7 @@
 "assouplissements": [],
 "publie": "2026-11-05T01:11:07.100Z",
 "deja_propose": "2026-12-09",
-"dispo": "2026-12-12",
+"dispo": "2026-12-13",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1324,7 +1297,7 @@
 "sans parking"
 ],
 "publie": "2026-12-02T19:52:50.308Z",
-"deja_propose": null,
+"deja_propose": "2026-12-12",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -1675,6 +1648,35 @@
 "deja_propose": "2026-12-08",
 "dispo": null,
 "dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:ag752861-501251618",
+"sources": [
+"bienici"
+],
+"loyer": 894,
+"pieces": 2,
+"surface": 33,
+"arr": 5,
+"quartier": "Saint-Pierre",
+"agence": "IMMOJEUNE",
+"url_agence": "https://www.google.com/search?q=IMMOJEUNE%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "656",
+"url_bienici": "https://www.bienici.com/annonce/ag752861-501251618",
+"url_figaro": null,
+"exterieur": null,
+"parking": true,
+"parking_option": false,
+"ext_source": null,
+"park_source": "description",
+"assouplissements": [
+"sans balcon ni terrasse"
+],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": "2026-11-25",
+"dispo": "2026-12-13",
+"dispo_source": "description",
 "parfait_pp": false
 }
 ]
