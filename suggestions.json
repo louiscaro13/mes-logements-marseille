@@ -1,7 +1,7 @@
 {
-"genere": "2026-12-13T14:36:04+00:00",
+"genere": "2026-12-14T14:35:27+00:00",
 "lues": {
-"bienici": 448,
+"bienici": 446,
 "figaro": 0
 },
 "echecs": [
@@ -29,33 +29,6 @@
 "dispo_min": "2026-12-25"
 },
 "annonces": [
-{
-"id": "bi:ag132582-566500739",
-"sources": [
-"bienici"
-],
-"loyer": 710,
-"pieces": 2,
-"surface": 36,
-"arr": 10,
-"quartier": "La Timone",
-"agence": "IMMOBILIERE PUJOL",
-"url_agence": "http://www.immobiliere-pujol.fr/",
-"reference": "1873neot",
-"url_bienici": "https://www.bienici.com/annonce/ag132582-566500739",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "2026-12-11T17:00:57.105Z",
-"deja_propose": "2026-12-12",
-"dispo": "2027-01-05",
-"dispo_source": "annonce",
-"parfait_pp": true
-},
 {
 "id": "bi:ag134777-562130108",
 "sources": [
@@ -165,6 +138,33 @@
 "parfait_pp": true
 },
 {
+"id": "bi:apimo-6011959",
+"sources": [
+"bienici"
+],
+"loyer": 900,
+"pieces": 2,
+"surface": 45.9,
+"arr": 12,
+"quartier": "Saint-Julien",
+"agence": "Hermès immo",
+"url_agence": "https://www.google.com/search?q=Herm%C3%A8s%20immo%20agence%20immobili%C3%A8re%20Marseille",
+"reference": null,
+"url_bienici": "https://www.bienici.com/annonce/apimo-6011959",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "description",
+"assouplissements": [],
+"publie": "2026-12-14T13:46:03.843Z",
+"deja_propose": null,
+"dispo": "2027-01-01",
+"dispo_source": "description",
+"parfait_pp": true
+},
+{
 "id": "bi:hektor-comtesseciotat-8784",
 "sources": [
 "bienici"
@@ -268,6 +268,33 @@
 "assouplissements": [],
 "publie": "2026-12-02T13:56:36.909Z",
 "deja_propose": "2026-12-04",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:nestenn-1-99938539048",
+"sources": [
+"bienici"
+],
+"loyer": 830,
+"pieces": 2,
+"surface": 48,
+"arr": 10,
+"quartier": "La Timone",
+"agence": "NESTENN MARSEILLE 08",
+"url_agence": "https://www.google.com/search?q=NESTENN%20MARSEILLE%2008%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "588",
+"url_bienici": "https://www.bienici.com/annonce/nestenn-1-99938539048",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-11-27T17:15:21.041Z",
+"deja_propose": "2026-11-27",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -619,7 +646,7 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-30",
-"dispo": "2026-12-13",
+"dispo": "2026-12-14",
 "dispo_source": "annonce",
 "parfait_pp": false
 },
@@ -727,7 +754,7 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-12-12",
-"dispo": "2026-12-13",
+"dispo": "2026-12-14",
 "dispo_source": "annonce",
 "parfait_pp": false
 },
@@ -943,8 +970,35 @@
 "assouplissements": [],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-13",
+"dispo": "2026-12-14",
 "dispo_source": "description",
+"parfait_pp": false
+},
+{
+"id": "bi:nockee-prop_ad_0345wHPuRAeAUfhUr2nwBB",
+"sources": [
+"bienici"
+],
+"loyer": 804,
+"pieces": 2,
+"surface": 44,
+"arr": 14,
+"quartier": "Saint-Barthélémy",
+"agence": "clickandrent",
+"url_agence": "https://www.google.com/search?q=clickandrent%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "A880",
+"url_bienici": "https://www.bienici.com/annonce/nockee-prop_ad_0345wHPuRAeAUfhUr2nwBB",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": "2026-11-25",
+"dispo": "2026-12-15",
+"dispo_source": "annonce",
 "parfait_pp": false
 },
 {
@@ -1026,33 +1080,6 @@
 "deja_propose": "2026-11-25",
 "dispo": null,
 "dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:nockee-prop_ad_0345wHPuRAeAUfhUr2nwBB",
-"sources": [
-"bienici"
-],
-"loyer": 828,
-"pieces": 2,
-"surface": 44,
-"arr": 14,
-"quartier": "Saint-Barthélémy",
-"agence": "clickandrent",
-"url_agence": "https://www.google.com/search?q=clickandrent%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "A880",
-"url_bienici": "https://www.bienici.com/annonce/nockee-prop_ad_0345wHPuRAeAUfhUr2nwBB",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-25",
-"dispo": "2026-12-12",
-"dispo_source": "annonce",
 "parfait_pp": false
 },
 {
@@ -1186,7 +1213,7 @@
 "assouplissements": [],
 "publie": "2026-11-05T01:11:07.100Z",
 "deja_propose": "2026-12-09",
-"dispo": "2026-12-13",
+"dispo": "2026-12-14",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1213,33 +1240,6 @@
 "assouplissements": [],
 "publie": "2026-12-10T01:24:13.461Z",
 "deja_propose": "2026-12-10",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:netty-theagency-appt-3541",
-"sources": [
-"bienici"
-],
-"loyer": 900,
-"pieces": 3,
-"surface": 53.17,
-"arr": 11,
-"quartier": "Marseille 11",
-"agence": "THE AGENCY",
-"url_agence": "https://www.google.com/search?q=THE%20AGENCY%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "LA3541-THEAGENCY",
-"url_bienici": "https://www.bienici.com/annonce/netty-theagency-appt-3541",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "2026-12-02T17:07:28.724Z",
-"deja_propose": "2026-12-03",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -1535,35 +1535,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:apimo-87635896",
-"sources": [
-"bienici"
-],
-"loyer": 850,
-"pieces": 2,
-"surface": 29.34,
-"arr": 5,
-"quartier": "Le Camas",
-"agence": "Dakey's",
-"url_agence": "https://www.google.com/search?q=Dakey%27s%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "87635896",
-"url_bienici": "https://www.bienici.com/annonce/apimo-87635896",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": false,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": null,
-"assouplissements": [
-"sans parking"
-],
-"publie": "2026-11-26T20:44:57.138Z",
-"deja_propose": "2026-12-07",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:gedeon-34259572",
 "sources": [
 "bienici"
@@ -1593,32 +1564,32 @@
 "parfait_pp": false
 },
 {
-"id": "bi:iad-france-2168153",
+"id": "bi:hektor-DALLAporta-941",
 "sources": [
 "bienici"
 ],
-"loyer": 865,
+"loyer": 850,
 "pieces": 2,
-"surface": 59.27,
+"surface": 30.01,
 "arr": 5,
-"quartier": "Le Camas",
-"agence": "IAD France / Romain Boussac",
-"url_agence": "https://bareme.iadfrance.fr/",
-"reference": "2168153",
-"url_bienici": "https://www.bienici.com/annonce/iad-france-2168153",
+"quartier": "Baille",
+"agence": "Cabinet DALLAPORTA",
+"url_agence": "https://dallaportaimmobilier.la-boite-immo.com/",
+"reference": "174BAI2",
+"url_bienici": "https://www.bienici.com/annonce/hektor-DALLAporta-941",
 "url_figaro": null,
-"exterieur": "balcon",
+"exterieur": "terrasse",
 "parking": false,
 "parking_option": false,
-"ext_source": "description",
+"ext_source": "annonce",
 "park_source": null,
 "assouplissements": [
 "sans parking"
 ],
-"publie": "2026-11-25T20:58:35.869Z",
-"deja_propose": "2026-11-26",
-"dispo": null,
-"dispo_source": null,
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": "2026-11-27",
+"dispo": "2026-12-14",
+"dispo_source": "description",
 "parfait_pp": false
 },
 {
@@ -1675,7 +1646,36 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-13",
+"dispo": "2026-12-14",
+"dispo_source": "description",
+"parfait_pp": false
+},
+{
+"id": "bi:ag132057-541833962",
+"sources": [
+"bienici"
+],
+"loyer": 617,
+"pieces": 1,
+"surface": 21,
+"arr": 5,
+"quartier": "Baille",
+"agence": "C2 IMMO",
+"url_agence": "https://c2-immo.fr/",
+"reference": "260722-090439",
+"url_bienici": "https://www.bienici.com/annonce/ag132057-541833962",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "description",
+"assouplissements": [
+"T1"
+],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": "2026-11-25",
+"dispo": "2026-12-14",
 "dispo_source": "description",
 "parfait_pp": false
 }
