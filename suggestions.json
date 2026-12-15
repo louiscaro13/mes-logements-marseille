@@ -1,14 +1,14 @@
 {
-"genere": "2026-12-14T14:35:27+00:00",
+"genere": "2026-12-15T14:35:30+00:00",
 "lues": {
-"bienici": 446,
+"bienici": 444,
 "figaro": 0
 },
 "echecs": [
 "Le Figaro"
 ],
-"parfaits": 45,
-"parfaits_pp": 5,
+"parfaits": 42,
+"parfaits_pp": 7,
 "criteres": {
 "pieces": [
 2,
@@ -84,6 +84,33 @@
 "parfait_pp": true
 },
 {
+"id": "bi:ag136077-567150386",
+"sources": [
+"bienici"
+],
+"loyer": 763,
+"pieces": 2,
+"surface": 38,
+"arr": 8,
+"quartier": "Sainte-Anne",
+"agence": "SQUARE HABITAT MARSEILLE",
+"url_agence": "https://www.squarehabitat.fr/",
+"reference": "576603",
+"url_bienici": "https://www.bienici.com/annonce/ag136077-567150386",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-12-14T20:33:51.159Z",
+"deja_propose": null,
+"dispo": "2026-12-28",
+"dispo_source": "annonce",
+"parfait_pp": true
+},
+{
 "id": "bi:ag135026-566229788",
 "sources": [
 "bienici"
@@ -138,6 +165,33 @@
 "parfait_pp": true
 },
 {
+"id": "bi:century-21-202_830_19871",
+"sources": [
+"bienici"
+],
+"loyer": 890,
+"pieces": 3,
+"surface": 62.4,
+"arr": 14,
+"quartier": "Saint-Barthélémy",
+"agence": "CENTURY 21 Immo-Conseil",
+"url_agence": "https://www.century21-ic-location-marseille.com/",
+"reference": "19871",
+"url_bienici": "https://www.bienici.com/annonce/century-21-202_830_19871",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-11-05T01:11:07.100Z",
+"deja_propose": "2026-12-09",
+"dispo": "2027-05-01",
+"dispo_source": "description",
+"parfait_pp": true
+},
+{
 "id": "bi:apimo-6011959",
 "sources": [
 "bienici"
@@ -159,7 +213,7 @@
 "park_source": "description",
 "assouplissements": [],
 "publie": "2026-12-14T13:46:03.843Z",
-"deja_propose": null,
+"deja_propose": "2026-12-14",
 "dispo": "2027-01-01",
 "dispo_source": "description",
 "parfait_pp": true
@@ -246,33 +300,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:iad-france-2169112",
-"sources": [
-"bienici"
-],
-"loyer": 803.1,
-"pieces": 2,
-"surface": 45,
-"arr": 10,
-"quartier": "La Timone",
-"agence": "IAD France / Julie Garnier",
-"url_agence": "https://bareme.iadfrance.fr/",
-"reference": "2169112",
-"url_bienici": "https://www.bienici.com/annonce/iad-france-2169112",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": true,
-"ext_source": "description",
-"park_source": "description",
-"assouplissements": [],
-"publie": "2026-12-02T13:56:36.909Z",
-"deja_propose": "2026-12-04",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:nestenn-1-99938539048",
 "sources": [
 "bienici"
@@ -354,6 +381,33 @@
 "parfait_pp": false
 },
 {
+"id": "bi:hektor-corner-immo-62",
+"sources": [
+"bienici"
+],
+"loyer": 790,
+"pieces": 2,
+"surface": 43,
+"arr": 4,
+"quartier": "Les Chartreux",
+"agence": "L'immobilière CEPAC",
+"url_agence": "https://corner-immo.la-boite-immo.com/",
+"reference": "T2 avec GGE",
+"url_bienici": "https://www.bienici.com/annonce/hektor-corner-immo-62",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "description",
+"assouplissements": [],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
 "id": "bi:immo-facile-61865148",
 "sources": [
 "bienici"
@@ -378,33 +432,6 @@
 "deja_propose": "2026-12-11",
 "dispo": "2026-12-15",
 "dispo_source": "description",
-"parfait_pp": false
-},
-{
-"id": "bi:hektor-projetimgest-2740",
-"sources": [
-"bienici"
-],
-"loyer": 900,
-"pieces": 2,
-"surface": 30.68,
-"arr": 4,
-"quartier": "Les Chartreux",
-"agence": "PROJET IMMO GESTION ",
-"url_agence": "http://www.projetimmogestion.com/",
-"reference": "191126",
-"url_bienici": "https://www.bienici.com/annonce/hektor-projetimgest-2740",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "description",
-"assouplissements": [],
-"publie": "2026-11-19T16:04:29.204Z",
-"deja_propose": "2026-11-25",
-"dispo": null,
-"dispo_source": null,
 "parfait_pp": false
 },
 {
@@ -499,7 +526,7 @@
 "arr": 9,
 "quartier": "Sainte-Marguerite",
 "agence": "GUIS IMMOBILIER",
-"url_agence": "https://www.google.com/search?q=GUIS%20IMMOBILIER%20agence%20immobili%C3%A8re%20Marseille",
+"url_agence": "https://www.stein-immo.fr/",
 "reference": "LO018260506",
 "url_bienici": "https://www.bienici.com/annonce/ag135026-552041396",
 "url_figaro": null,
@@ -597,57 +624,30 @@
 "parfait_pp": false
 },
 {
-"id": "bi:ag132582-564455012",
+"id": "bi:hektor-comtesseciotat-55997",
 "sources": [
 "bienici"
 ],
-"loyer": 825,
+"loyer": 790,
 "pieces": 2,
-"surface": 40,
-"arr": 8,
-"quartier": "Le Rouet",
-"agence": "IMMOBILIERE PUJOL",
-"url_agence": "http://www.immobiliere-pujol.fr/",
-"reference": "1488neot",
-"url_bienici": "https://www.bienici.com/annonce/ag132582-564455012",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "2026-12-02T18:56:08.070Z",
-"deja_propose": "2026-12-03",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:mgc-ancien-SNI_0000_263884",
-"sources": [
-"bienici"
-],
-"loyer": 840.19,
-"pieces": 2,
-"surface": 52,
-"arr": 8,
-"quartier": "Saint-Giniez",
-"agence": "CDC HABITAT",
-"url_agence": "https://www.google.com/search?q=CDC%20HABITAT%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "SNI_0000_263884",
-"url_bienici": "https://www.bienici.com/annonce/mgc-ancien-SNI_0000_263884",
+"surface": 43,
+"arr": 2,
+"quartier": "Euroméditerranée",
+"agence": "LA COMTESSE IMMOBILIER ",
+"url_agence": "http://www.lacomtesse.fr/",
+"reference": "123456",
+"url_bienici": "https://www.bienici.com/annonce/hektor-comtesseciotat-55997",
 "url_figaro": null,
 "exterieur": "terrasse",
 "parking": true,
 "parking_option": false,
-"ext_source": "description",
-"park_source": "annonce",
+"ext_source": "annonce",
+"park_source": "description",
 "assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-30",
-"dispo": "2026-12-14",
-"dispo_source": "annonce",
+"publie": "2026-11-24T09:27:24.520Z",
+"deja_propose": "2026-11-25",
+"dispo": null,
+"dispo_source": null,
 "parfait_pp": false
 },
 {
@@ -728,33 +728,6 @@
 "publie": "2026-11-24T22:55:35.962Z",
 "deja_propose": "2026-11-25",
 "dispo": "2026-12-24",
-"dispo_source": "annonce",
-"parfait_pp": false
-},
-{
-"id": "bi:mgc-ancien-SNI_0000_268241",
-"sources": [
-"bienici"
-],
-"loyer": 888.75,
-"pieces": 2,
-"surface": 53,
-"arr": 8,
-"quartier": "Saint-Giniez",
-"agence": "CDC HABITAT",
-"url_agence": "https://www.google.com/search?q=CDC%20HABITAT%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "SNI_0000_268241",
-"url_bienici": "https://www.bienici.com/annonce/mgc-ancien-SNI_0000_268241",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "description",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-12-12",
-"dispo": "2026-12-14",
 "dispo_source": "annonce",
 "parfait_pp": false
 },
@@ -970,35 +943,8 @@
 "assouplissements": [],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-14",
-"dispo_source": "description",
-"parfait_pp": false
-},
-{
-"id": "bi:nockee-prop_ad_0345wHPuRAeAUfhUr2nwBB",
-"sources": [
-"bienici"
-],
-"loyer": 804,
-"pieces": 2,
-"surface": 44,
-"arr": 14,
-"quartier": "Saint-Barthélémy",
-"agence": "clickandrent",
-"url_agence": "https://www.google.com/search?q=clickandrent%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "A880",
-"url_bienici": "https://www.bienici.com/annonce/nockee-prop_ad_0345wHPuRAeAUfhUr2nwBB",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-25",
 "dispo": "2026-12-15",
-"dispo_source": "annonce",
+"dispo_source": "description",
 "parfait_pp": false
 },
 {
@@ -1168,7 +1114,7 @@
 "sources": [
 "bienici"
 ],
-"loyer": 880,
+"loyer": 870,
 "pieces": 2,
 "surface": 53,
 "arr": 13,
@@ -1188,33 +1134,6 @@
 "deja_propose": "2026-11-26",
 "dispo": null,
 "dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:century-21-202_830_19871",
-"sources": [
-"bienici"
-],
-"loyer": 890,
-"pieces": 3,
-"surface": 62.4,
-"arr": 14,
-"quartier": "Saint-Barthélémy",
-"agence": "CENTURY 21 Immo-Conseil",
-"url_agence": "https://www.century21-ic-location-marseille.com/",
-"reference": "19871",
-"url_bienici": "https://www.bienici.com/annonce/century-21-202_830_19871",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "2026-11-05T01:11:07.100Z",
-"deja_propose": "2026-12-09",
-"dispo": "2026-12-14",
-"dispo_source": "description",
 "parfait_pp": false
 },
 {
@@ -1300,35 +1219,6 @@
 "deja_propose": "2026-12-12",
 "dispo": null,
 "dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:ag132582-562933943",
-"sources": [
-"bienici"
-],
-"loyer": 850,
-"pieces": 2,
-"surface": 28,
-"arr": 6,
-"quartier": "Castellane",
-"agence": "IMMOBILIERE PUJOL",
-"url_agence": "http://www.immobiliere-pujol.fr/",
-"reference": "1770neot",
-"url_bienici": "https://www.bienici.com/annonce/ag132582-562933943",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": false,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": null,
-"assouplissements": [
-"sans parking"
-],
-"publie": "2026-11-26T14:19:59.968Z",
-"deja_propose": "2026-12-03",
-"dispo": "2026-11-19",
-"dispo_source": "annonce",
 "parfait_pp": false
 },
 {
@@ -1588,7 +1478,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-12-14",
+"dispo": "2026-12-15",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1646,7 +1536,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-14",
+"dispo": "2026-12-15",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1675,8 +1565,124 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-14",
+"dispo": "2026-12-15",
 "dispo_source": "description",
+"parfait_pp": false
+},
+{
+"id": "bi:netty-company39599kba-appt-2312",
+"sources": [
+"bienici"
+],
+"loyer": 650,
+"pieces": 2,
+"surface": 29.73,
+"arr": 10,
+"quartier": "Marseille 10",
+"agence": "AU BUREAU DE L'IMMO",
+"url_agence": "https://www.google.com/search?q=AU%20BUREAU%20DE%20L%27IMMO%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "LA2312-ABDL",
+"url_bienici": "https://www.bienici.com/annonce/netty-company39599kba-appt-2312",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": false,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-10-30T16:57:31.664Z",
+"deja_propose": "2026-11-25",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:era-2-61782580",
+"sources": [
+"bienici"
+],
+"loyer": 830,
+"pieces": 3,
+"surface": 52,
+"arr": 10,
+"quartier": "La Capelette",
+"agence": "ERA ADEQUAT IMMOBILIER",
+"url_agence": "https://www.google.com/search?q=ERA%20ADEQUAT%20IMMOBILIER%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "3084",
+"url_bienici": "https://www.bienici.com/annonce/era-2-61782580",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": false,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-12-01T09:36:40.992Z",
+"deja_propose": "2026-12-01",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:ag135527-564923213",
+"sources": [
+"bienici"
+],
+"loyer": 850,
+"pieces": 3,
+"surface": 51,
+"arr": 10,
+"quartier": "Saint-Tronc",
+"agence": "IMMO DE FRANCE PROVENCE",
+"url_agence": "https://www.google.com/search?q=IMMO%20DE%20FRANCE%20PROVENCE%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "319",
+"url_bienici": "https://www.bienici.com/annonce/ag135527-564923213",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": false,
+"parking_option": false,
+"ext_source": "description",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-12-04T12:12:43.835Z",
+"deja_propose": "2026-12-11",
+"dispo": "2026-11-27",
+"dispo_source": "annonce",
+"parfait_pp": false
+},
+{
+"id": "bi:ag694538-564953099",
+"sources": [
+"bienici"
+],
+"loyer": 923,
+"pieces": 3,
+"surface": 63,
+"arr": 10,
+"quartier": "Pont de Vivaux",
+"agence": "Valority Administration de Biens",
+"url_agence": "https://www.citya.com/",
+"reference": "VAL-26752",
+"url_bienici": "https://www.bienici.com/annonce/ag694538-564953099",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": true,
+"parking_option": false,
+"ext_source": "description",
+"park_source": "annonce",
+"assouplissements": [
+"budget 923 € (> 900 €)"
+],
+"publie": "2026-12-04T15:31:16.910Z",
+"deja_propose": "2026-12-11",
+"dispo": "2027-01-03",
+"dispo_source": "annonce",
 "parfait_pp": false
 }
 ]
