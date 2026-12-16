@@ -1,7 +1,7 @@
 {
-"genere": "2026-12-15T14:35:30+00:00",
+"genere": "2026-12-16T14:35:26+00:00",
 "lues": {
-"bienici": 444,
+"bienici": 445,
 "figaro": 0
 },
 "echecs": [
@@ -29,6 +29,33 @@
 "dispo_min": "2026-12-25"
 },
 "annonces": [
+{
+"id": "bi:ag313862-567404948",
+"sources": [
+"bienici"
+],
+"loyer": 778,
+"pieces": 2,
+"surface": 43,
+"arr": 4,
+"quartier": "La Blancarde",
+"agence": "CREDIT AGRICOLE IMMOBILIER SERVICES",
+"url_agence": "https://www.ca-immobilier.fr/",
+"reference": "565383",
+"url_bienici": "https://www.bienici.com/annonce/ag313862-567404948",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "description",
+"assouplissements": [],
+"publie": "2026-12-15T22:52:22.508Z",
+"deja_propose": null,
+"dispo": "2027-01-13",
+"dispo_source": "annonce",
+"parfait_pp": true
+},
 {
 "id": "bi:ag134777-562130108",
 "sources": [
@@ -105,7 +132,7 @@
 "park_source": "annonce",
 "assouplissements": [],
 "publie": "2026-12-14T20:33:51.159Z",
-"deja_propose": null,
+"deja_propose": "2026-12-15",
 "dispo": "2026-12-28",
 "dispo_source": "annonce",
 "parfait_pp": true
@@ -161,33 +188,6 @@
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
 "dispo": "2027-08-01",
-"dispo_source": "description",
-"parfait_pp": true
-},
-{
-"id": "bi:century-21-202_830_19871",
-"sources": [
-"bienici"
-],
-"loyer": 890,
-"pieces": 3,
-"surface": 62.4,
-"arr": 14,
-"quartier": "Saint-Barthélémy",
-"agence": "CENTURY 21 Immo-Conseil",
-"url_agence": "https://www.century21-ic-location-marseille.com/",
-"reference": "19871",
-"url_bienici": "https://www.bienici.com/annonce/century-21-202_830_19871",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "2026-11-05T01:11:07.100Z",
-"deja_propose": "2026-12-09",
-"dispo": "2027-05-01",
 "dispo_source": "description",
 "parfait_pp": true
 },
@@ -402,7 +402,7 @@
 "park_source": "description",
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": null,
+"deja_propose": "2026-12-15",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -894,33 +894,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:era-2-24129792",
-"sources": [
-"bienici"
-],
-"loyer": 797.01,
-"pieces": 2,
-"surface": 42.44,
-"arr": 12,
-"quartier": "Les Trois Lucs",
-"agence": "ERA AGENCE DES 3 LUCS",
-"url_agence": "https://www.google.com/search?q=ERA%20AGENCE%20DES%203%20LUCS%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "1647-RG",
-"url_bienici": "https://www.bienici.com/annonce/era-2-24129792",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "description",
-"park_source": "description",
-"assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-12-05",
-"dispo": "2026-12-01",
-"dispo_source": "description",
-"parfait_pp": false
-},
-{
 "id": "bi:hektor-comtesseciotat-56832",
 "sources": [
 "bienici"
@@ -943,33 +916,33 @@
 "assouplissements": [],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-15",
+"dispo": "2026-12-16",
 "dispo_source": "description",
 "parfait_pp": false
 },
 {
-"id": "bi:ag136077-565876094",
+"id": "bi:hektor-projetimgest-2379",
 "sources": [
 "bienici"
 ],
-"loyer": 808,
+"loyer": 800,
 "pieces": 2,
-"surface": 41,
+"surface": 39.85,
 "arr": 12,
-"quartier": "Montolivet",
-"agence": "SQUARE HABITAT MARSEILLE",
-"url_agence": "https://www.squarehabitat.fr/",
-"reference": "569879",
-"url_bienici": "https://www.bienici.com/annonce/ag136077-565876094",
+"quartier": "Les Caillols",
+"agence": "PROJET IMMO GESTION ",
+"url_agence": "http://www.projetimmogestion.com/",
+"reference": "170",
+"url_bienici": "https://www.bienici.com/annonce/hektor-projetimgest-2379",
 "url_figaro": null,
 "exterieur": "terrasse",
 "parking": true,
 "parking_option": false,
 "ext_source": "annonce",
-"park_source": "description",
+"park_source": "annonce",
 "assouplissements": [],
-"publie": "2026-12-08T22:36:08.908Z",
-"deja_propose": "2026-12-09",
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": "2026-11-30",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -1137,6 +1110,33 @@
 "parfait_pp": false
 },
 {
+"id": "bi:century-21-202_830_19871",
+"sources": [
+"bienici"
+],
+"loyer": 890,
+"pieces": 3,
+"surface": 62.4,
+"arr": 14,
+"quartier": "Saint-Barthélémy",
+"agence": "CENTURY 21 Immo-Conseil",
+"url_agence": "https://www.century21-ic-location-marseille.com/",
+"reference": "19871",
+"url_bienici": "https://www.bienici.com/annonce/century-21-202_830_19871",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-11-05T01:11:07.100Z",
+"deja_propose": "2026-12-09",
+"dispo": "2026-12-16",
+"dispo_source": "description",
+"parfait_pp": false
+},
+{
 "id": "bi:century-21-202_279_68192",
 "sources": [
 "bienici"
@@ -1159,6 +1159,35 @@
 "assouplissements": [],
 "publie": "2026-12-10T01:24:13.461Z",
 "deja_propose": "2026-12-10",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:citya-immobilier-1282-GES03650147-93",
+"sources": [
+"bienici"
+],
+"loyer": 668.68,
+"pieces": 2,
+"surface": 28.33,
+"arr": 6,
+"quartier": "Castellane",
+"agence": "Citya Perier Immobilier",
+"url_agence": "https://www.citya.com/",
+"reference": "GES03650147-93",
+"url_bienici": "https://www.bienici.com/annonce/citya-immobilier-1282-GES03650147-93",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": false,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-12-15T16:06:28.062Z",
+"deja_propose": null,
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -1222,6 +1251,35 @@
 "parfait_pp": false
 },
 {
+"id": "bi:hektor-comtesseciotat-56475",
+"sources": [
+"bienici"
+],
+"loyer": 805,
+"pieces": 2,
+"surface": 32,
+"arr": 6,
+"quartier": "Vauban",
+"agence": "LA COMTESSE IMMOBILIER ",
+"url_agence": "http://www.lacomtesse.fr/",
+"reference": "512",
+"url_bienici": "https://www.bienici.com/annonce/hektor-comtesseciotat-56475",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": false,
+"parking_option": false,
+"ext_source": "description",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-12-16T10:35:09.618Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
 "id": "bi:hektor-berthoz-2063",
 "sources": [
 "bienici"
@@ -1277,35 +1335,6 @@
 "deja_propose": "2026-12-08",
 "dispo": null,
 "dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:ag210198-559262498",
-"sources": [
-"bienici"
-],
-"loyer": 938,
-"pieces": 2,
-"surface": 39,
-"arr": 6,
-"quartier": "Lodi",
-"agence": "IMODIRECT",
-"url_agence": "https://www.google.com/search?q=IMODIRECT%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "AN006472",
-"url_bienici": "https://www.bienici.com/annonce/ag210198-559262498",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [
-"budget 938 € (> 900 €)"
-],
-"publie": "2026-11-10T19:04:13.612Z",
-"deja_propose": "2026-11-25",
-"dispo": "2026-12-17",
-"dispo_source": "annonce",
 "parfait_pp": false
 },
 {
@@ -1367,35 +1396,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:ag132582-566203316",
-"sources": [
-"bienici"
-],
-"loyer": 740,
-"pieces": 2,
-"surface": 40,
-"arr": 5,
-"quartier": "Baille",
-"agence": "IMMOBILIERE PUJOL",
-"url_agence": "http://www.immobiliere-pujol.fr/",
-"reference": "1760neot",
-"url_bienici": "https://www.bienici.com/annonce/ag132582-566203316",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": false,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": null,
-"assouplissements": [
-"sans parking"
-],
-"publie": "2026-12-10T10:14:53.605Z",
-"deja_propose": "2026-12-10",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:hektor-comtesseciotat-56976",
 "sources": [
 "bienici"
@@ -1425,35 +1425,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:gedeon-34259572",
-"sources": [
-"bienici"
-],
-"loyer": 850,
-"pieces": 2,
-"surface": 41,
-"arr": 5,
-"quartier": "Baille",
-"agence": "CABINET AURIOL",
-"url_agence": "https://www.miralles-immo.fr/",
-"reference": "2271",
-"url_bienici": "https://www.bienici.com/annonce/gedeon-34259572",
-"url_figaro": null,
-"exterieur": null,
-"parking": true,
-"parking_option": false,
-"ext_source": null,
-"park_source": "annonce",
-"assouplissements": [
-"sans balcon ni terrasse"
-],
-"publie": "2026-11-24T11:30:48.841Z",
-"deja_propose": "2026-12-07",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:hektor-DALLAporta-941",
 "sources": [
 "bienici"
@@ -1478,7 +1449,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-12-15",
+"dispo": "2026-12-16",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1536,7 +1507,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-15",
+"dispo": "2026-12-16",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1565,7 +1536,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-15",
+"dispo": "2026-12-16",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1596,6 +1567,35 @@
 "deja_propose": "2026-11-25",
 "dispo": null,
 "dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:hektor-comtesseciotat-56874",
+"sources": [
+"bienici"
+],
+"loyer": 750,
+"pieces": 2,
+"surface": 39,
+"arr": 10,
+"quartier": "La Capelette",
+"agence": "LA COMTESSE IMMOBILIER ",
+"url_agence": "http://www.lacomtesse.fr/",
+"reference": "842*",
+"url_bienici": "https://www.bienici.com/annonce/hektor-comtesseciotat-56874",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": false,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-11-20T09:27:49.466Z",
+"deja_propose": "2026-11-25",
+"dispo": "2026-12-16",
+"dispo_source": "description",
 "parfait_pp": false
 },
 {
