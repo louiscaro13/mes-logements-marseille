@@ -1,13 +1,13 @@
 {
-"genere": "2026-12-18T14:36:01+00:00",
+"genere": "2026-12-19T14:35:34+00:00",
 "lues": {
-"bienici": 429,
+"bienici": 418,
 "figaro": 0
 },
 "echecs": [
 "Le Figaro"
 ],
-"parfaits": 36,
+"parfaits": 34,
 "parfaits_pp": 7,
 "criteres": {
 "pieces": [
@@ -402,7 +402,7 @@
 "park_source": "annonce",
 "assouplissements": [],
 "publie": "2026-12-17T18:41:19.894Z",
-"deja_propose": null,
+"deja_propose": "2026-12-18",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -489,33 +489,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:ag132582-560515814",
-"sources": [
-"bienici"
-],
-"loyer": 885,
-"pieces": 3,
-"surface": 53,
-"arr": 9,
-"quartier": "Sainte-Marguerite",
-"agence": "IMMOBILIERE PUJOL",
-"url_agence": "http://www.immobiliere-pujol.fr/",
-"reference": "1455neot",
-"url_bienici": "https://www.bienici.com/annonce/ag132582-560515814",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "description",
-"assouplissements": [],
-"publie": "2026-11-16T18:32:18.550Z",
-"deja_propose": null,
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:century-21-202_3686_550",
 "sources": [
 "bienici"
@@ -543,19 +516,19 @@
 "parfait_pp": false
 },
 {
-"id": "bi:iad-france-2159637",
+"id": "bi:hektor-comtesseciotat-25981",
 "sources": [
 "bienici"
 ],
-"loyer": 770.81,
+"loyer": 706,
 "pieces": 2,
-"surface": 40,
+"surface": 44,
 "arr": 2,
-"quartier": "Euroméditerranée",
-"agence": "IAD France / Caroline Nalin",
-"url_agence": "https://bareme.iadfrance.fr/",
-"reference": "2159637",
-"url_bienici": "https://www.bienici.com/annonce/iad-france-2159637",
+"quartier": "La Joliette",
+"agence": "LA COMTESSE IMMOBILIER ",
+"url_agence": "http://www.lacomtesse.fr/",
+"reference": "LAJOLIETTET2-MCY",
+"url_bienici": "https://www.bienici.com/annonce/hektor-comtesseciotat-25981",
 "url_figaro": null,
 "exterieur": "terrasse",
 "parking": true,
@@ -563,10 +536,10 @@
 "ext_source": "annonce",
 "park_source": "annonce",
 "assouplissements": [],
-"publie": "2026-11-18T18:55:48.268Z",
-"deja_propose": "2026-11-29",
-"dispo": null,
-"dispo_source": null,
+"publie": "2026-12-18T18:52:55.705Z",
+"deja_propose": null,
+"dispo": "2026-12-18",
+"dispo_source": "annonce",
 "parfait_pp": false
 },
 {
@@ -729,33 +702,6 @@
 "deja_propose": "2026-11-25",
 "dispo": null,
 "dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:ag135282-561426911",
-"sources": [
-"bienici"
-],
-"loyer": 730,
-"pieces": 3,
-"surface": 55,
-"arr": 13,
-"quartier": "Saint-Just",
-"agence": "SIAB IMMO",
-"url_agence": "https://www.siab-immo.fr/",
-"reference": "1676",
-"url_bienici": "https://www.bienici.com/annonce/ag135282-561426911",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "description",
-"park_source": "description",
-"assouplissements": [],
-"publie": "2026-11-20T10:16:18.799Z",
-"deja_propose": "2026-11-25",
-"dispo": "2026-12-14",
-"dispo_source": "annonce",
 "parfait_pp": false
 },
 {
@@ -969,7 +915,7 @@
 "park_source": "description",
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": null,
+"deja_propose": "2026-12-18",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -999,35 +945,6 @@
 "deja_propose": "2026-12-10",
 "dispo": null,
 "dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:ag340369-565964003",
-"sources": [
-"bienici"
-],
-"loyer": 790,
-"pieces": 2,
-"surface": 48,
-"arr": 6,
-"quartier": "Marseille 6",
-"agence": "CAPIFRANCE - Rachel BLOUIN",
-"url_agence": "http://assets.digitregroup.io/",
-"reference": "340935038013",
-"url_bienici": "https://www.bienici.com/annonce/ag340369-565964003",
-"url_figaro": null,
-"exterieur": null,
-"parking": true,
-"parking_option": false,
-"ext_source": null,
-"park_source": "description",
-"assouplissements": [
-"sans balcon ni terrasse"
-],
-"publie": "2026-12-09T09:12:41.213Z",
-"deja_propose": "2026-12-09",
-"dispo": "2027-01-04",
-"dispo_source": "description",
 "parfait_pp": false
 },
 {
@@ -1199,7 +1116,7 @@
 "sans parking"
 ],
 "publie": "2026-12-18T01:22:24.203Z",
-"deja_propose": null,
+"deja_propose": "2026-12-18",
 "dispo": "2027-01-01",
 "dispo_source": "description",
 "parfait_pp": false
@@ -1234,35 +1151,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:hektor-sogebrimo-6720",
-"sources": [
-"bienici"
-],
-"loyer": 810,
-"pieces": 2,
-"surface": 48.67,
-"arr": 5,
-"quartier": "Le Camas",
-"agence": "CABINET LAUGIER-FINE",
-"url_agence": "https://laugierfine.immo/",
-"reference": "T2   Chave",
-"url_bienici": "https://www.bienici.com/annonce/hektor-sogebrimo-6720",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": false,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": null,
-"assouplissements": [
-"sans parking"
-],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": null,
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:hektor-DALLAporta-941",
 "sources": [
 "bienici"
@@ -1287,7 +1175,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-12-18",
+"dispo": "2026-12-19",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1345,7 +1233,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-18",
+"dispo": "2026-12-19",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1374,7 +1262,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-18",
+"dispo": "2026-12-19",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1432,7 +1320,7 @@
 ],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-18",
+"dispo": "2026-12-19",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1634,7 +1522,7 @@
 "sans parking"
 ],
 "publie": "2026-12-16T15:13:40.599Z",
-"deja_propose": null,
+"deja_propose": "2026-12-18",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -1663,7 +1551,7 @@
 "sans parking"
 ],
 "publie": "2026-12-14T17:22:59.779Z",
-"deja_propose": null,
+"deja_propose": "2026-12-18",
 "dispo": "2027-01-07",
 "dispo_source": "annonce",
 "parfait_pp": false
@@ -1692,9 +1580,125 @@
 "sans parking"
 ],
 "publie": "2026-12-15T15:29:44.458Z",
+"deja_propose": "2026-12-18",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:laforet-immo-facile-53049512",
+"sources": [
+"bienici"
+],
+"loyer": 845,
+"pieces": 2,
+"surface": 30.55,
+"arr": 4,
+"quartier": "Cinq Avenues",
+"agence": "Laforêt MARSEILLE 04",
+"url_agence": "https://www.google.com/search?q=Lafor%C3%AAt%20MARSEILLE%2004%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "6067",
+"url_bienici": "https://www.bienici.com/annonce/laforet-immo-facile-53049512",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": false,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-12-03T15:38:35.376Z",
 "deja_propose": null,
 "dispo": null,
 "dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:ag752345-562751327",
+"sources": [
+"bienici"
+],
+"loyer": 850,
+"pieces": 2,
+"surface": 45,
+"arr": 4,
+"quartier": "Les Chartreux",
+"agence": "MANDA",
+"url_agence": "https://www.google.com/search?q=MANDA%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "MANDA-BI76847-1",
+"url_bienici": "https://www.bienici.com/annonce/ag752345-562751327",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": false,
+"parking_option": false,
+"ext_source": "description",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-11-25T20:03:41.384Z",
+"deja_propose": null,
+"dispo": "2026-12-05",
+"dispo_source": "description",
+"parfait_pp": false
+},
+{
+"id": "bi:hektor-ag131537-8163",
+"sources": [
+"bienici"
+],
+"loyer": 610,
+"pieces": 1,
+"surface": 30.1,
+"arr": 4,
+"quartier": "Chutes Lavie",
+"agence": "SIAB IMMO",
+"url_agence": "http://www.siab-immo.fr/",
+"reference": "1998",
+"url_bienici": "https://www.bienici.com/annonce/hektor-ag131537-8163",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": true,
+"parking_option": true,
+"ext_source": "description",
+"park_source": "description",
+"assouplissements": [
+"T1"
+],
+"publie": "2026-12-10T15:31:10.191Z",
+"deja_propose": null,
+"dispo": "2027-01-08",
+"dispo_source": "annonce",
+"parfait_pp": false
+},
+{
+"id": "bi:gedeon-26769635",
+"sources": [
+"bienici"
+],
+"loyer": 625,
+"pieces": 2,
+"surface": 34,
+"arr": 9,
+"quartier": "Sainte-Marguerite",
+"agence": "CABINET AURIOL",
+"url_agence": "https://www.google.com/search?q=CABINET%20AURIOL%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "185501",
+"url_bienici": "https://www.bienici.com/annonce/gedeon-26769635",
+"url_figaro": null,
+"exterieur": "loggia",
+"parking": false,
+"parking_option": false,
+"ext_source": "description",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": null,
+"dispo": "2026-12-18",
+"dispo_source": "annonce",
 "parfait_pp": false
 }
 ]
