@@ -1,14 +1,14 @@
 {
-"genere": "2026-12-21T14:35:40+00:00",
+"genere": "2026-12-22T14:35:26+00:00",
 "lues": {
-"bienici": 414,
+"bienici": 419,
 "figaro": 0
 },
 "echecs": [
 "Le Figaro"
 ],
-"parfaits": 32,
-"parfaits_pp": 7,
+"parfaits": 31,
+"parfaits_pp": 8,
 "criteres": {
 "pieces": [
 2,
@@ -161,6 +161,33 @@
 "publie": "2026-12-10T12:30:35.465Z",
 "deja_propose": "2026-12-10",
 "dispo": "2026-12-28",
+"dispo_source": "annonce",
+"parfait_pp": true
+},
+{
+"id": "bi:ag694538-568637993",
+"sources": [
+"bienici"
+],
+"loyer": 845,
+"pieces": 3,
+"surface": 62,
+"arr": 15,
+"quartier": "La Cabucelle",
+"agence": "Valority Administration de Biens",
+"url_agence": "https://www.google.com/search?q=Valority%20Administration%20de%20Biens%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "VAL-22597",
+"url_bienici": "https://www.bienici.com/annonce/ag694538-568637993",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": true,
+"parking_option": false,
+"ext_source": "description",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-12-21T14:41:20.117Z",
+"deja_propose": null,
+"dispo": "2027-01-14",
 "dispo_source": "annonce",
 "parfait_pp": true
 },
@@ -435,33 +462,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:hektor-sogebrimo-7984",
-"sources": [
-"bienici"
-],
-"loyer": 900,
-"pieces": 3,
-"surface": 60.56,
-"arr": 4,
-"quartier": "Cinq Avenues",
-"agence": "CABINET LAUGIER-FINE",
-"url_agence": "https://laugierfine.immo/",
-"reference": "T3 3 Frères Carasso",
-"url_bienici": "https://www.bienici.com/annonce/hektor-sogebrimo-7984",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "2026-12-16T16:56:47.190Z",
-"deja_propose": "2026-12-17",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:netty-egagency-appt-2934",
 "sources": [
 "bienici"
@@ -705,6 +705,33 @@
 "parfait_pp": false
 },
 {
+"id": "bi:hektor-projetimgest-2379",
+"sources": [
+"bienici"
+],
+"loyer": 800,
+"pieces": 2,
+"surface": 39.85,
+"arr": 12,
+"quartier": "Les Caillols",
+"agence": "PROJET IMMO GESTION ",
+"url_agence": "http://www.projetimmogestion.com/",
+"reference": "170",
+"url_bienici": "https://www.bienici.com/annonce/hektor-projetimgest-2379",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": "2026-11-30",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
 "id": "bi:century-21-202_279_68193",
 "sources": [
 "bienici"
@@ -727,60 +754,6 @@
 "assouplissements": [],
 "publie": "2026-12-10T01:24:13.461Z",
 "deja_propose": "2026-12-10",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:ag343928-560677097",
-"sources": [
-"bienici"
-],
-"loyer": 825.53,
-"pieces": 2,
-"surface": 42,
-"arr": 11,
-"quartier": "La Pomme",
-"agence": "Orpi C'Immo Beaux Arts",
-"url_agence": "https://static.orpi.com/",
-"reference": "VOO1-8M2-JIB",
-"url_bienici": "https://www.bienici.com/annonce/ag343928-560677097",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "2026-11-17T11:31:04.411Z",
-"deja_propose": "2026-11-25",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:immo-facile-58124945",
-"sources": [
-"bienici"
-],
-"loyer": 841.71,
-"pieces": 2,
-"surface": 46.57,
-"arr": 12,
-"quartier": "Saint-Julien",
-"agence": "Quadral Property - Venelles",
-"url_agence": "https://www.google.com/search?q=Quadral%20Property%20-%20Venelles%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "838-A31",
-"url_bienici": "https://www.bienici.com/annonce/immo-facile-58124945",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-25",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -1068,6 +1041,35 @@
 "parfait_pp": false
 },
 {
+"id": "bi:ag132582-568631999",
+"sources": [
+"bienici"
+],
+"loyer": 800,
+"pieces": 2,
+"surface": 49,
+"arr": 5,
+"quartier": "Saint-Pierre",
+"agence": "IMMOBILIERE PUJOL",
+"url_agence": "http://www.immobiliere-pujol.fr/",
+"reference": "1966neot",
+"url_bienici": "https://www.bienici.com/annonce/ag132582-568631999",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": false,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "2026-12-21T14:32:30.637Z",
+"deja_propose": null,
+"dispo": "2026-12-21",
+"dispo_source": "annonce",
+"parfait_pp": false
+},
+{
 "id": "bi:hektor-DALLAporta-941",
 "sources": [
 "bienici"
@@ -1092,7 +1094,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-12-21",
+"dispo": "2026-12-22",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1150,7 +1152,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-21",
+"dispo": "2026-12-22",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1179,7 +1181,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-21",
+"dispo": "2026-12-22",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1237,7 +1239,7 @@
 ],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-21",
+"dispo": "2026-12-22",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1353,35 +1355,6 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-12-17",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:ag132582-555202649",
-"sources": [
-"bienici"
-],
-"loyer": 695,
-"pieces": 1,
-"surface": 19,
-"arr": 10,
-"quartier": "La Capelette",
-"agence": "IMMOBILIERE PUJOL",
-"url_agence": "http://www.immobiliere-pujol.fr/",
-"reference": "974neot",
-"url_bienici": "https://www.bienici.com/annonce/ag132582-555202649",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [
-"T1"
-],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-11-25",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -1613,7 +1586,7 @@
 "sans parking"
 ],
 "publie": "2026-12-10T16:46:55.850Z",
-"deja_propose": null,
+"deja_propose": "2026-12-21",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -1642,7 +1615,7 @@
 "sans balcon ni terrasse"
 ],
 "publie": "2026-11-12T16:34:13.268Z",
-"deja_propose": null,
+"deja_propose": "2026-12-21",
 "dispo": "2026-11-29",
 "dispo_source": "annonce",
 "parfait_pp": false
@@ -1671,8 +1644,8 @@
 "sans parking"
 ],
 "publie": "2026-12-08T09:10:35.189Z",
-"deja_propose": null,
-"dispo": "2026-12-21",
+"deja_propose": "2026-12-21",
+"dispo": "2026-12-22",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1700,6 +1673,35 @@
 "sans parking"
 ],
 "publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": "2026-12-21",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:netty-egagency-appt-2946",
+"sources": [
+"bienici"
+],
+"loyer": 950,
+"pieces": 2,
+"surface": 35,
+"arr": 9,
+"quartier": "Les Baumettes",
+"agence": "EG AGENCY",
+"url_agence": "https://egagency.fr/",
+"reference": "LA2946-EGAGENCY",
+"url_bienici": "https://www.bienici.com/annonce/netty-egagency-appt-2946",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [
+"budget 950 € (> 900 €)"
+],
+"publie": "2026-12-22T12:39:46.223Z",
 "deja_propose": null,
 "dispo": null,
 "dispo_source": null,
