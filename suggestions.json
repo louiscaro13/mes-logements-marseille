@@ -1,14 +1,14 @@
 {
-"genere": "2026-12-22T14:35:26+00:00",
+"genere": "2026-12-23T14:35:33+00:00",
 "lues": {
-"bienici": 419,
+"bienici": 416,
 "figaro": 0
 },
 "echecs": [
 "Le Figaro"
 ],
-"parfaits": 31,
-"parfaits_pp": 8,
+"parfaits": 32,
+"parfaits_pp": 9,
 "criteres": {
 "pieces": [
 2,
@@ -29,6 +29,33 @@
 "dispo_min": "2026-12-25"
 },
 "annonces": [
+{
+"id": "bi:ag130161-566086268",
+"sources": [
+"bienici"
+],
+"loyer": 850,
+"pieces": 3,
+"surface": 58,
+"arr": 10,
+"quartier": "Saint-Tronc",
+"agence": "GIT'IMMO",
+"url_agence": "https://www.citya.com/",
+"reference": "I70588",
+"url_bienici": "https://www.bienici.com/annonce/ag130161-566086268",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-12-09T19:40:57.703Z",
+"deja_propose": "2026-12-10",
+"dispo": "2027-08-28",
+"dispo_source": "description",
+"parfait_pp": true
+},
 {
 "id": "bi:ag313862-567404948",
 "sources": [
@@ -186,7 +213,7 @@
 "park_source": "annonce",
 "assouplissements": [],
 "publie": "2026-12-21T14:41:20.117Z",
-"deja_propose": null,
+"deja_propose": "2026-12-22",
 "dispo": "2027-01-14",
 "dispo_source": "annonce",
 "parfait_pp": true
@@ -349,33 +376,6 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-12-02",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:ag130161-566086268",
-"sources": [
-"bienici"
-],
-"loyer": 850,
-"pieces": 3,
-"surface": 58,
-"arr": 10,
-"quartier": "Saint-Tronc",
-"agence": "GIT'IMMO",
-"url_agence": "https://www.google.com/search?q=GIT%27IMMO%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "I70588",
-"url_bienici": "https://www.bienici.com/annonce/ag130161-566086268",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "description",
-"assouplissements": [],
-"publie": "2026-12-09T19:40:57.703Z",
-"deja_propose": "2026-12-10",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -570,33 +570,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:ag440414-564781373",
-"sources": [
-"bienici"
-],
-"loyer": 864,
-"pieces": 2,
-"surface": 41,
-"arr": 8,
-"quartier": "Pointe Rouge",
-"agence": "Proprietes Privees - Sylvie HOUZE",
-"url_agence": "https://www.google.com/search?q=Proprietes%20Privees%20-%20Sylvie%20HOUZE%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "445524SYLH",
-"url_bienici": "https://www.bienici.com/annonce/ag440414-564781373",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "2026-12-03T21:20:39.464Z",
-"deja_propose": "2026-12-04",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:ag313862-562523108",
 "sources": [
 "bienici"
@@ -759,6 +732,33 @@
 "parfait_pp": false
 },
 {
+"id": "bi:ag343928-560677097",
+"sources": [
+"bienici"
+],
+"loyer": 825.53,
+"pieces": 2,
+"surface": 42,
+"arr": 11,
+"quartier": "La Pomme",
+"agence": "Orpi C'Immo Beaux Arts",
+"url_agence": "https://static.orpi.com/",
+"reference": "VOO1-8M2-JIB",
+"url_bienici": "https://www.bienici.com/annonce/ag343928-560677097",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-11-17T11:31:04.411Z",
+"deja_propose": "2026-11-25",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
 "id": "bi:apimo-86743838",
 "sources": [
 "bienici"
@@ -781,6 +781,33 @@
 "assouplissements": [],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:ag130161-568923455",
+"sources": [
+"bienici"
+],
+"loyer": 855,
+"pieces": 2,
+"surface": 41,
+"arr": 13,
+"quartier": "Marseille 13",
+"agence": "GIT'IMMO",
+"url_agence": "https://www.google.com/search?q=GIT%27IMMO%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "I70375",
+"url_bienici": "https://www.bienici.com/annonce/ag130161-568923455",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "description",
+"assouplissements": [],
+"publie": "2026-12-22T20:08:46.063Z",
+"deja_propose": null,
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -1064,7 +1091,7 @@
 "sans parking"
 ],
 "publie": "2026-12-21T14:32:30.637Z",
-"deja_propose": null,
+"deja_propose": "2026-12-22",
 "dispo": "2026-12-21",
 "dispo_source": "annonce",
 "parfait_pp": false
@@ -1094,7 +1121,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-12-22",
+"dispo": "2026-12-23",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1152,7 +1179,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-22",
+"dispo": "2026-12-23",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1181,7 +1208,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-22",
+"dispo": "2026-12-23",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1239,7 +1266,7 @@
 ],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-22",
+"dispo": "2026-12-23",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1447,35 +1474,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:laforet-immo-facile-53049512",
-"sources": [
-"bienici"
-],
-"loyer": 845,
-"pieces": 2,
-"surface": 30.55,
-"arr": 4,
-"quartier": "Cinq Avenues",
-"agence": "Laforêt MARSEILLE 04",
-"url_agence": "https://www.google.com/search?q=Lafor%C3%AAt%20MARSEILLE%2004%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "6067",
-"url_bienici": "https://www.bienici.com/annonce/laforet-immo-facile-53049512",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": false,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": null,
-"assouplissements": [
-"sans parking"
-],
-"publie": "2026-12-03T15:38:35.376Z",
-"deja_propose": "2026-12-19",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:ag752345-562751327",
 "sources": [
 "bienici"
@@ -1502,6 +1500,64 @@
 "deja_propose": "2026-12-19",
 "dispo": "2026-12-05",
 "dispo_source": "description",
+"parfait_pp": false
+},
+{
+"id": "bi:ics-pra_PRADO_loc-LAPP113257",
+"sources": [
+"bienici"
+],
+"loyer": 850,
+"pieces": 2,
+"surface": 30.19,
+"arr": 4,
+"quartier": "Cinq Avenues",
+"agence": "PRADO IMMOBILIER",
+"url_agence": "https://www.prado-immobilier.com/",
+"reference": "LAPP113257",
+"url_bienici": "https://www.bienici.com/annonce/ics-pra_PRADO_loc-LAPP113257",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": false,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": null,
+"assouplissements": [
+"sans parking"
+],
+"publie": "1970-01-01T00:00:00.000Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:ag130161-568923395",
+"sources": [
+"bienici"
+],
+"loyer": 995,
+"pieces": 3,
+"surface": 54,
+"arr": 4,
+"quartier": "La Blancarde",
+"agence": "GIT'IMMO",
+"url_agence": "https://www.google.com/search?q=GIT%27IMMO%20agence%20immobili%C3%A8re%20Marseille",
+"reference": "I63388",
+"url_bienici": "https://www.bienici.com/annonce/ag130161-568923395",
+"url_figaro": null,
+"exterieur": "balcon",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "description",
+"assouplissements": [
+"budget 995 € (> 900 €)"
+],
+"publie": "2026-12-22T20:08:46.063Z",
+"deja_propose": null,
+"dispo": null,
+"dispo_source": null,
 "parfait_pp": false
 },
 {
@@ -1645,66 +1701,8 @@
 ],
 "publie": "2026-12-08T09:10:35.189Z",
 "deja_propose": "2026-12-21",
-"dispo": "2026-12-22",
+"dispo": "2026-12-23",
 "dispo_source": "description",
-"parfait_pp": false
-},
-{
-"id": "bi:ag132057-549829550",
-"sources": [
-"bienici"
-],
-"loyer": 890,
-"pieces": 2,
-"surface": 50,
-"arr": 9,
-"quartier": "Mazargues",
-"agence": "C2 IMMO",
-"url_agence": "https://c2-immo.fr/",
-"reference": "260915-074309",
-"url_bienici": "https://www.bienici.com/annonce/ag132057-549829550",
-"url_figaro": null,
-"exterieur": "balcon",
-"parking": false,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": null,
-"assouplissements": [
-"sans parking"
-],
-"publie": "1970-01-01T00:00:00.000Z",
-"deja_propose": "2026-12-21",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:netty-egagency-appt-2946",
-"sources": [
-"bienici"
-],
-"loyer": 950,
-"pieces": 2,
-"surface": 35,
-"arr": 9,
-"quartier": "Les Baumettes",
-"agence": "EG AGENCY",
-"url_agence": "https://egagency.fr/",
-"reference": "LA2946-EGAGENCY",
-"url_bienici": "https://www.bienici.com/annonce/netty-egagency-appt-2946",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [
-"budget 950 € (> 900 €)"
-],
-"publie": "2026-12-22T12:39:46.223Z",
-"deja_propose": null,
-"dispo": null,
-"dispo_source": null,
 "parfait_pp": false
 }
 ]
