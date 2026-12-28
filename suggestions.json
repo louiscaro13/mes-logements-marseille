@@ -1,5 +1,5 @@
 {
-"genere": "2026-12-27T14:35:37+00:00",
+"genere": "2026-12-28T14:35:21+00:00",
 "lues": {
 "bienici": 422,
 "figaro": 0
@@ -7,7 +7,7 @@
 "echecs": [
 "Le Figaro"
 ],
-"parfaits": 32,
+"parfaits": 33,
 "parfaits_pp": 7,
 "criteres": {
 "pieces": [
@@ -273,33 +273,6 @@
 "parfait_pp": false
 },
 {
-"id": "bi:nestenn-1-99938539048",
-"sources": [
-"bienici"
-],
-"loyer": 830,
-"pieces": 2,
-"surface": 48,
-"arr": 10,
-"quartier": "La Timone",
-"agence": "NESTENN MARSEILLE 08",
-"url_agence": "https://www.google.com/search?q=NESTENN%20MARSEILLE%2008%20agence%20immobili%C3%A8re%20Marseille",
-"reference": "588",
-"url_bienici": "https://www.bienici.com/annonce/nestenn-1-99938539048",
-"url_figaro": null,
-"exterieur": "terrasse",
-"parking": true,
-"parking_option": false,
-"ext_source": "annonce",
-"park_source": "annonce",
-"assouplissements": [],
-"publie": "2026-11-27T17:15:21.041Z",
-"deja_propose": "2026-11-27",
-"dispo": null,
-"dispo_source": null,
-"parfait_pp": false
-},
-{
 "id": "bi:apimo-7913818",
 "sources": [
 "bienici"
@@ -511,6 +484,60 @@
 "assouplissements": [],
 "publie": "2026-12-23T16:33:40.283Z",
 "deja_propose": "2026-12-24",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:hektor-comtesseciotat-55997",
+"sources": [
+"bienici"
+],
+"loyer": 790,
+"pieces": 2,
+"surface": 43,
+"arr": 2,
+"quartier": "Euroméditerranée",
+"agence": "LA COMTESSE IMMOBILIER ",
+"url_agence": "http://www.lacomtesse.fr/",
+"reference": "123456",
+"url_bienici": "https://www.bienici.com/annonce/hektor-comtesseciotat-55997",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "description",
+"assouplissements": [],
+"publie": "2026-11-24T09:27:24.520Z",
+"deja_propose": "2026-11-25",
+"dispo": null,
+"dispo_source": null,
+"parfait_pp": false
+},
+{
+"id": "bi:iad-france-2159637",
+"sources": [
+"bienici"
+],
+"loyer": 850.81,
+"pieces": 2,
+"surface": 40,
+"arr": 2,
+"quartier": "Euroméditerranée",
+"agence": "IAD France / Caroline Nalin",
+"url_agence": "https://bareme.iadfrance.fr/",
+"reference": "2159637",
+"url_bienici": "https://www.bienici.com/annonce/iad-france-2159637",
+"url_figaro": null,
+"exterieur": "terrasse",
+"parking": true,
+"parking_option": false,
+"ext_source": "annonce",
+"park_source": "annonce",
+"assouplissements": [],
+"publie": "2026-11-18T18:55:48.268Z",
+"deja_propose": "2026-11-29",
 "dispo": null,
 "dispo_source": null,
 "parfait_pp": false
@@ -1179,7 +1206,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-27",
-"dispo": "2026-12-27",
+"dispo": "2026-12-28",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1237,7 +1264,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-27",
+"dispo": "2026-12-28",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1266,7 +1293,7 @@
 ],
 "publie": "1970-01-01T00:00:00.000Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-27",
+"dispo": "2026-12-28",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1324,7 +1351,7 @@
 ],
 "publie": "2026-11-20T09:27:49.466Z",
 "deja_propose": "2026-11-25",
-"dispo": "2026-12-27",
+"dispo": "2026-12-28",
 "dispo_source": "description",
 "parfait_pp": false
 },
@@ -1674,35 +1701,6 @@
 "deja_propose": "2026-12-21",
 "dispo": null,
 "dispo_source": null,
-"parfait_pp": false
-},
-{
-"id": "bi:hektor-ag131537-8337",
-"sources": [
-"bienici"
-],
-"loyer": 797,
-"pieces": 2,
-"surface": 29,
-"arr": 9,
-"quartier": "Belsunce",
-"agence": "SIAB IMMO",
-"url_agence": "http://www.siab-immo.fr/",
-"reference": "1668",
-"url_bienici": "https://www.bienici.com/annonce/hektor-ag131537-8337",
-"url_figaro": null,
-"exterieur": null,
-"parking": true,
-"parking_option": true,
-"ext_source": null,
-"park_source": "description",
-"assouplissements": [
-"sans balcon ni terrasse"
-],
-"publie": "2026-11-12T16:34:13.268Z",
-"deja_propose": "2026-12-21",
-"dispo": "2026-11-29",
-"dispo_source": "annonce",
 "parfait_pp": false
 }
 ]
